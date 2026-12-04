@@ -2,15 +2,15 @@
 
 Machine-readable indicators of compromise, refreshed automatically. Each publish lists the indicators **first seen in the last 24 hours** — every indicator appears in exactly one daily publish, and ones still active from earlier days are not repeated. To build a cumulative blocklist, keep the previous days' files (the `daily/` archive has them).
 
-**Last updated:** 2026-12-03 22:00 UTC — **1,600 indicators** · TLP:CLEAR
+**Last updated:** 2026-12-04 22:00 UTC — **1,621 indicators** · TLP:CLEAR
 
 | Type | Count |
 |---|---:|
-| Malware Hashes (SHA256) | 525 |
-| Malicious IPs | 427 |
-| Malware Hashes (MD5) | 295 |
-| Malicious URLs | 276 |
-| Malicious Domains | 77 |
+| Malicious URLs | 614 |
+| Malware Hashes (SHA256) | 517 |
+| Malicious IPs | 211 |
+| Malware Hashes (MD5) | 200 |
+| Malicious Domains | 79 |
 
 ## Consume it
 
@@ -45,7 +45,7 @@ collections  https://raw.githubusercontent.com/r4y79/ti-feed/main/taxii2/api/col
 
 | Collection | Objects | Endpoint |
 |---|---:|---|
-| IOCs — new in last 24 hours | 1,601 | [`objects`](https://raw.githubusercontent.com/r4y79/ti-feed/main/taxii2/api/collections/ffbda76d-19e2-5545-a2cc-bbb5d6ee0f14/objects/index.json) |
+| IOCs — new in last 24 hours | 1,622 | [`objects`](https://raw.githubusercontent.com/r4y79/ti-feed/main/taxii2/api/collections/ffbda76d-19e2-5545-a2cc-bbb5d6ee0f14/objects/index.json) |
 | CISA KEV (30days) | 45 | [`objects`](https://raw.githubusercontent.com/r4y79/ti-feed/main/taxii2/api/collections/b0959dd1-db13-5431-ba4d-bbc866a2cf22/objects/index.json) |
 | CVE (30days) | 34 | [`objects`](https://raw.githubusercontent.com/r4y79/ti-feed/main/taxii2/api/collections/c6715fd0-21b8-50c5-85bd-bfba36bce52f/objects/index.json) |
 
@@ -58,7 +58,7 @@ curl -s https://raw.githubusercontent.com/r4y79/ti-feed/main/taxii2/api/collecti
 
 ## Archive
 
-`daily/YYYY/MM/` keeps every past run — a dated report and the matching CSV. Newest: [`daily/2026/12/report_20261203.md`](daily/2026/12/report_20261203.md).
+`daily/YYYY/MM/` keeps every past run — a dated report and the matching CSV. Newest: [`daily/2026/12/report_20261204.md`](daily/2026/12/report_20261204.md).
 
 ## Scope and limitations
 

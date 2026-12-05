@@ -1,0 +1,1375 @@
+type,value,source,threat_type,tags,first_seen,last_seen,confidence
+domain,0aw52ywxpzf9kyxrhxzawoa.is,threatfox,XOR DDoS,"threatfox,honeypot,xorddos",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,0lv1skw1.divaboutiquesulmona.com,threatfox,ClearFake,"threatfox,ClearFake,mac-0xdcf2,macOS",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,1.b95541987.workers.dev,threatfox,Unknown RAT,"threatfox,BatRatSteaer,RAT",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,25a70qdv.easthaddonpc.org.uk,threatfox,ClearFake,"threatfox,ClearFake,mac-0x236d,macOS",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,3d-druck-jaeger.de,threatfox,StrelaStealer,"threatfox,StrelaStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,3patak.hu,threatfox,StrelaStealer,"threatfox,StrelaStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,acbohlin.com,threatfox,StrelaStealer,"threatfox,StrelaStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,acceso.cienciadeesencia.org,threatfox,StrelaStealer,"threatfox,StrelaStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,activaaventura.com,threatfox,StrelaStealer,"threatfox,StrelaStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,aero-parkovka.ru,threatfox,StrelaStealer,"threatfox,StrelaStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,aev.vn,threatfox,StrelaStealer,"threatfox,StrelaStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,aguaglaciar.co.mz,threatfox,StrelaStealer,"threatfox,StrelaStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,aidapropaganda.com.br,threatfox,StrelaStealer,"threatfox,StrelaStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,ajstrychologia.pl,threatfox,StrelaStealer,"threatfox,StrelaStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,alexmassimo.eu,threatfox,StrelaStealer,"threatfox,StrelaStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,alexyelverton.com,threatfox,StrelaStealer,"threatfox,StrelaStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,alikhlaspunden.e-pantiasuhan.com,threatfox,StrelaStealer,"threatfox,StrelaStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,alineprato.com,threatfox,StrelaStealer,"threatfox,StrelaStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,alomhazasok.hu,threatfox,StrelaStealer,"threatfox,StrelaStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,alpin.pt,threatfox,StrelaStealer,"threatfox,StrelaStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,anggakrishna.com,threatfox,StrelaStealer,"threatfox,StrelaStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,anli-creation.com,threatfox,StrelaStealer,"threatfox,StrelaStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,apple1.site.transip.me,threatfox,StrelaStealer,"threatfox,StrelaStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,apriori.world,threatfox,StrelaStealer,"threatfox,StrelaStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,arikelman-org.phillipbarron.com,threatfox,StrelaStealer,"threatfox,StrelaStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,arshsazann.com,threatfox,StrelaStealer,"threatfox,StrelaStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,atlas01.tattoo,threatfox,Remus,"threatfox,RemusStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,atlasgo.com.br,threatfox,StrelaStealer,"threatfox,StrelaStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,av.bombay.st,threatfox,Unknown Stealer,"threatfox,LazyWinStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,baraka4drtp.org,threatfox,Vidar,"threatfox,Vidar",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,bombay.st,threatfox,Unknown Stealer,"threatfox,LazyWinStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,brisk-thistle-taerfliae.pro,threatfox,IClickFix,"threatfox,ClickFix",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,chinkon.eth,threatfox,Mirai,"threatfox,ens,honeypot",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,depereselect.org,threatfox,ClearFake,"threatfox,ClearFake",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,downloads.getmonero.org,threatfox,Unknown malware,"threatfox,fake-wallet,FeatherWallet,monero",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,dp-iccho.com,threatfox,ClearFake,"threatfox,5December2026,ClearFake,Commandline,macOS",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,dundeepresbytery.org.uk,threatfox,ClearFake,"threatfox,5December2026,ClearFake,Commandline,macOS",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,easthaddonpc.org.uk,threatfox,ClearFake,"threatfox,5December2026,ClearFake,Commandline,macOS",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,elpibe.com.pe,threatfox,IClickFix,"threatfox,ClickFix,etherhiding,Polygon",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,fck-yuo-pidor-ru.info,threatfox,WARDENStealer,"threatfox,WARDENStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,fdnymuseumshop.org,threatfox,ClearFake,"threatfox,5December2026,ClearFake,Commandline,macOS",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka11.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka110.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1100.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1101.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1102.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1103.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1104.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1105.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1106.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1107.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1108.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1109.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka111.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1110.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1111.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1112.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1113.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1114.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1115.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1116.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1117.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1118.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1119.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka112.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1120.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1121.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1122.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1123.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1124.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1125.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1126.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1127.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1128.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1129.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka113.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1130.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1131.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1132.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1133.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1134.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1135.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1136.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1137.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1138.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1139.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka114.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1140.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1141.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1142.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1143.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1144.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1145.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1146.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1147.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1148.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1149.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka115.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka1150.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka116.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka117.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka118.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka119.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka12.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka120.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka121.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka122.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka123.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka124.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka125.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka126.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka127.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka128.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka129.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka13.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka130.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka131.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka132.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka133.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka134.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka135.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka136.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka137.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka138.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka139.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka14.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka140.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka141.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka142.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka143.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka144.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka145.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka146.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka147.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka148.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka149.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka15.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka150.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka151.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka152.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka153.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka154.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka155.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka156.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka157.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka158.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka159.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka16.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka160.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka161.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka162.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka163.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka164.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka165.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka166.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka167.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka168.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka169.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka17.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka170.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka171.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka172.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka173.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka174.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka175.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka176.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka177.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka178.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka179.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka18.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka180.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka181.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka182.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka183.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka184.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka185.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka186.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka187.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka188.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka189.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka19.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka190.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka191.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka192.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka193.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka194.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka195.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka196.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka197.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka198.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,foenfispopka199.live,threatfox,SalatStealer,"threatfox,SalatStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,geo360.tattoo,threatfox,Remus,"threatfox,RemusStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,ghuha369.dp-iccho.com,threatfox,ClearFake,"threatfox,ClearFake,mac-0xdcf2,macOS",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,gq33kwfj.depereselect.org,threatfox,ClearFake,"threatfox,ClearFake,mac-0x68dc,macOS",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,grid88.tattoo,threatfox,Remus,"threatfox,RemusStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,harborframe.cfd,threatfox,Unknown Loader,"threatfox,OffLoader",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,infectedchink.eth,threatfox,Mirai,"threatfox,ens,honeypot",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,kt.baraka4drtp.org,threatfox,Vidar,"threatfox,Vidar",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,licrafta.com,threatfox,Remus,"threatfox,RemusStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,lloomify.com,threatfox,Remus,"threatfox,RemusStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,lp.pixlclinic.com,threatfox,IClickFix,"threatfox,ClickFix,etherhiding,Polygon",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,m.trendbet425.com,threatfox,Unknown malware,"threatfox,ClickFix",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,m.ultrabet948.com,threatfox,Unknown malware,"threatfox,ClickFix",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,map404.tattoo,threatfox,Remus,"threatfox,RemusStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,mn.bento4d-abc.com,threatfox,IClickFix,"threatfox,BSC-testnet,ClickFix,etherhiding",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,old.stolo.in,threatfox,IClickFix,"threatfox,BSC-testnet,ClickFix,etherhiding",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,pineapple.nvms9000.su,threatfox,Drifter,"threatfox,drifter,honeypot",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,preprod2.ikibox.com,threatfox,ClearFake,"threatfox,compromised,etherhide",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,rebelinkbaby.com,threatfox,ClearFake,"threatfox,compromised,etherhide",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,relay.okodudu.ink,threatfox,Unknown RAT,"threatfox,ConnectWise,rmm,ScreenConnect",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,s90tcf82.fdnymuseumshop.org,threatfox,ClearFake,"threatfox,ClearFake,mac-0x0f14,macOS",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,service998.remont-holodilnik-pralka.space,threatfox,IClickFix,"threatfox,ClickFix,etherhiding,EVM",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,terra00.tattoo,threatfox,Remus,"threatfox,RemusStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,tritontrailerparts.com,threatfox,ClearFake,"threatfox,compromised,etherhide",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,tunnel-activation.cc,threatfox,WARDENStealer,threatfox,2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,tunnel-gateway.sbs,threatfox,WARDENStealer,threatfox,2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,wg9ut1f9.dundeepresbytery.org.uk,threatfox,ClearFake,"threatfox,ClearFake,mac-0xa07e,macOS",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,wipbet400.com,threatfox,AsyncRAT,"threatfox,asyncrat",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+domain,zw.baraka4drtp.org,threatfox,Vidar,"threatfox,Vidar",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,00002e53ff6f1f0a33ce26524a34eb7205ca90fd2cacb4cceb9d5c8e839b076f,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,02b0b24a60afafc8e026f4c8999c6342a1eb47268aa6d5d4a5e2fc79ddb21eb3,threatfox,VShell,"threatfox,exe,HongKong,pe,Vshell",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,03c292c78494c79328dc35e280f66f134873e20a77f75a89f8075e324597ad75,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,04e7bd16b8963de243c76c623721fd79b8623991fc5a735afe55f0812812494d,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,0501f4ad86b5e7f7ab0b3ebc98f5059a1a98553cacbab86709b917c402ed1831,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,0770df32caaebb9d943a414f45ba4eacc5b2f0ecfefbc16de3e96e03d919d170,threatfox,Remcos,"threatfox,HTA,ps1,remcos",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,099ff1a557234c197dcd2c68e55c809407590b9051994caef4bd554bbf9566b8,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,0b0ff5bf6b436a22cd335886faa57ac051932905236ce2c01ef22901c849dd12,threatfox,VShell,"threatfox,exe,HongKong,pe,Vshell",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,0dbd3f62be2085bf7552a86baf11558b88af621dcf1021c545d190dbaa9bf1aa,threatfox,Mirai,"threatfox,Mirai,Sh",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,0fb77f24ee6b838b8b7a5820b609e4056b2db7218fd04eaab826678bbcde8bf5,threatfox,Unknown Stealer,"threatfox,Clipper,jar,java,runelure,stealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,1017108416cf11dfbbaa51dbf45d59f51513c420be31d3fd70f23e02a8815201,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,10dd403adeebe68d02125e6721f0989b1152767180944e32a85340e9213e3191,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,117140bee29e5032c626cb413c1715107c088f785471f0f97fab1e84c743693c,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,11c3fc0928deca42329ec2e3b3f97f88a0db8247b1a39fd6b65cf5b82914ac5d,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,12e244664a160d677df5d87bb91c8bdbb407c25072f83d1e7ae349388557898f,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,13f7ff57803188f582a114f6095edb5ce4b134f69ff7acda7b1a745258d0802b,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,1466c7e37b74625dc3344722a07a4c4dcb46175920ab12a16c0182de326d1785,threatfox,Unknown Stealer,"threatfox,Clipper,jar,java,runelure,stealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,14dadccdb2bb7adef73931282618d060806271a943c48fa3f4cd23f816bf301e,threatfox,VShell,"threatfox,exe,pe,Vshell",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,15d91ff95152b730178b7bdb7a0789270ada91887a95f04ffc43e7a19ecbca44,threatfox,VShell,"threatfox,exe,HongKong,pe,Vshell",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,160a8df7fc92dc40d239913d2141988bd7f13b86ea7e9ed03130a9885b6fa9ce,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,16c103200c7f6ac1ad944a1a232d3d56a930bf8f737a63bb490c09b77c797393,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,1775496ec13d0bb9119beba58444d974e7d2f7daec0b553aa829c3a222e16e33,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,198e85c122563891401468d7345422dc96a78ca19832ec625feafc407a59de6f,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,1ababda257c85a7d0709386ac4c5acfe5f2e23af89f32e38c8888e86957b1750,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,1c0bcee0d9b47d8a36da16d38d27101ab12b65a72d41fdd3621f6d9b0149cac5,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,1d913fad4e514764954a69e7ff73f36f342814868da7228e3a6da3a74a77900d,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,1f1baac5b4e309b6cea8c095e6c6bd18df4a965211613a4af1e0400320108250,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,2293840c35de45910936974079e5e18fadf8a89723da518236e55715453d42bb,threatfox,AMOS,"threatfox,Amos,ClickFix,Foxveil,macOS",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,239c3c92d4c771ba54201485e021a4e052552f8dd21259ed825006e428a48b69,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,24700b3a8be7ae6a9ed6a1b8edecc5b31e09889c278c2b9e1dec541e7ce70b05,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,2676e5f40c6c191e5edee71696990664089fb79f1e5a9449b7257e973393f026,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,28a8035428ec5260591c58290c7d8d8ffc5f9a700a341976576cfc6b3682d7c5,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,2b0cc29d10dd9db28d1448192be23a6f283fde942e31f6b4f63e229d15e8357e,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,2b20cd5d59f5d582ae9ab163dc3915d16f6099ad3290d351fbacc279c27c2b6b,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,2b9e947e1b32954d9b2fb7a646b50f72fa584bccfd497929d5330401a093c8c8,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,2d33d97b524784d076c08b12b0d733dd164e173334533e18a735f6f7bea92ada,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,2dd8a25171b109800c93389020d0b3879a449c0ec1e3eaefadf6ad52c3957726,threatfox,VShell,"threatfox,exe,pe,Vshell",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,2f13955776a0e6d8f02631a20c0233448e6279fcfd38e48d808e0be0fbddadfc,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,2f7c513b9baecd9f2a79db8345eb3371aa6553da0667c5e68165756b773a805f,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,30a161c49bdb2e5d080f6101db9729ecfa196b7a989b2b02567434200d50c43d,threatfox,VShell,"threatfox,exe,pe,Vshell",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,33fcadf027f47f96a785654aad09ffd5f51f89936bdf2155794b736e8b9060fb,threatfox,VShell,"threatfox,exe,pe,Vshell",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,341ad4a7f9e44a9b0dae49969be92eb9e7e1eb7ea7dd2e96ac81f6d2f3d6472a,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,398eb277b9316a2cd84b2dea3a3f697c29807fed2f1cbb2bd1e3bcc408d4341c,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,3bd9dc88bd6a3f46254eb6c7b4076ffec9b6aaed1d928b4f92db0ac77bfab867,threatfox,Unknown Loader,"threatfox,ClickFix,encrypted,FakeCaptcha",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,3cd7cce85dcaffcd3c76cbbb2cb9a47b3c718c25577636121470c1523a2facc8,threatfox,VShell,"threatfox,exe,HongKong,pe,Vshell",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,3d04bccc8148b3e63f7e91ac6831abbd1e1a26b8f180ffbff7fef367eb4cd52e,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,3e6eb268ac8945f3b466598d91f28ee501c07b2c55d8e5d0580e5c4ef6ac8bf1,threatfox,Mirai,"threatfox,elf,Mirai",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,3ecec22a332eb44ccf9c046d9c98260f84c75804f27620169b3543fd11c4c7e9,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,3fdfec8c0f011822feb888ddb83ea221f27f4d7901c219f79ef76ea609bb77df,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,4044328b7883932b709d9933067744fe13704ab73b241f3b33a16b8a57116dc0,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,410e7cd2fad37360fa006a995927e4a50af83b3896d6d279fb1a66c24149da53,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,43085b2849cf7f6e62ee534958803783ebb47d3179ff0a8ad41c0562bb1b85a5,threatfox,AMOS,"threatfox,Amos,ClickFix,Foxveil,macOS",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,4386f2304a743a57ca3ba62cca4161ed326b4873fb89a233711401ba11f31ed0,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,438a8804b67e278cee3896d5daa5def1668fc145e7cb44c71d9f866b50bc56aa,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,43b0ddf05f9a510b4ac89a2613ebaa32206bf0341c7b2823ba4fe152774e5034,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,44a16ae836e04f2b6a03f828d3f2c04dcefbcd8e639db0851da5d041f82b4996,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,453462155ecb809632b707b3d4a4dc501be7876732d2e0bcd53f1b9c7d4073c8,threatfox,VShell,"threatfox,exe,HongKong,pe,Vshell",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,45ba1b6674d1f79e102b7e1d3391c3e19fc15b4b3e14e1d16a0dc64a2c1d8a36,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,47184560240debe7012b3a182ef4578061bf581c805414bb70ab2304ac0c5c75,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,473692fac4489f9e4d445a9e377db80b041b4d9985d94d6fc5cf62a61a9bc9bc,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,494e38bc15073c7c93a47d0ba80d9cab40da0014c3f1a4ddccf6ff3c32b32916,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,497218459f00a766133224c50bf4ad5990c2821acf5b6146451f4bb069fa370a,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,4a0f0b0c2779777146c843a0ccf0067735ea11ba784757ad15e21520ab2d7fd1,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,4c4e6211d0404794bf3d5eee8adf9d78b6f73e30c7816b25366225d5abb12fee,threatfox,AMOS,"threatfox,Amos,ClickFix,Foxveil,macOS",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,4c7c1241dd9ca630c9cbce3b194f5745637a840e5e55a658d04f5b575a721e6b,threatfox,VShell,"threatfox,China,exe,pe,Vshell",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,4e663f818300fdd9b230e116a8016fdb8bb98934ee744711ab73462e2a397ed7,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,4e6e2501143bff585237ea10a2131f6372ce8eaa38e94d241a497fc29200984e,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,5152648a0ce35a120e0590b33c77664f4a40cc4637e33fa8e6e06cc0876d3f94,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,546a7a5dd0477e8aa924efb6f8522ff01abf58e02c9a6ba9a729845d4da02d91,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,55c0a430e52cea53f0be74f65a7f3386532820e02f102a397b49dedf143a4b1a,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,55e3f2d1cd736e6aeb557834719b5a291209fbdb80e275ba0f33ea75bf804ef3,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,5a5f472ecd40710047396fb036a9a37fc82cb23cc1f5445a055e628283f0ea4f,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,5c881f1797526cdedf2ba2b5d9fd71cba5b386019ef4b6e51dce9ac70ef2b5a6,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,5de2477297ce93c054bf15b6a765fc21d900ccedfd0eb808967e463b829f14bd,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,5f4b56b0585fd51f420013a690ae008592f45f3fe0de735afcb7981d08ae6faf,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,6022bbe98780fa237a69bbaa2e0fd883cee2c3a891d15089485d725e6c8aa049,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,60af422e9435a4e618e95d94255c969b5440efbc2826e387d1fd2a5033b1628f,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,635d95e9ffbb861b003372702838ace793463d2914c45448eb39ad3a8093177b,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,642b962e234917964fdaa914e166b699dec1ce57ad09601fa84f0c067c49f12e,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,65b82e2565b6d12d6a119a514f4879312ef85fda0f25054520175a5e7c9b9e97,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,669d71b244e617246fddde96736c71afce31a84f22fa96dc361b3631ef2d7d5c,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,690a55f49264c2d1963f68bcf0f64c268121d578295e93007890e3b84cf5da2a,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,6a6ffe73ddb1f28f2f7a2ce19db5fc1322c3a1135774f21aeea91ef87df27004,threatfox,Mirai,"threatfox,elf,Mirai",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,6ad2120ccc7e0f38a54b24bfd9ae2ac56cd25be240e4af46a61ec4a4effccf62,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,6c7fddc6ab36a70949b1d05c613e31d2f2d11afec901a3e404652c7a4a02a1ea,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,6e6409537b0b700315062e6d77eb950e283ec7e1435ca105d5f9d927999cb156,threatfox,Unknown Stealer,"threatfox,Clipper,jar,java,runelure,stealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,6efe6a72e050a4049515c7c6b9a94982dd32d116ff37825fc7417c99e0d3854b,threatfox,Unknown Stealer,"threatfox,Clipper,jar,java,runelure,stealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,71b11c49d7452cd07ea6468b6a84ca90978349116ccd68d9a37562e2a5bc47b0,threatfox,Unknown Stealer,"threatfox,Clipper,jar,java,runelure,stealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,72356ae9989b0d17872c46727f317eed14d7d5cb9777d42e97e2737437abebae,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,742001103813ee3eceaae06183dfeb90cbfdc6851e72eb26613a981feb7083f9,threatfox,Unknown Stealer,"threatfox,Clipper,jar,java,runelure,stealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,75fe5bfaaa2df9b0b591e3113dbac15009f7e674a9a1c4d0aae069b3afe20ab6,threatfox,VShell,"threatfox,China,exe,pe,Vshell",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,764b22d9f92d6c7647f57c88628a46179a3f4c42534202cccd29d97a293604bb,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,77d7f11842bac763ea2df23250a05f90dc61471ff3c92ee9cf4bb37a55a0e229,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,77f2f4dc1ea9a7974485bfa75f22141dfd2e23085cd7352a1b1370e3a9a469ad,threatfox,AsyncRAT,"threatfox,asyncrat,cloaked,exe",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,7ca4f41528ee765f6b69033ac656b2486e356f80ae9290f9bc0dd58e7bd1f584,threatfox,Mirai,"threatfox,Mirai,Sh",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,7d8faf4a72ede54146bfa19498997f666a0aea513bb9622ab395ff47fc330a05,threatfox,Mirai,"threatfox,Mirai,Sh",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,7e5214b94352dcad306db0437c57fd453f743eec1ebe25bcccb4a0902c152304,threatfox,AMOS,"threatfox,Amos,ClickFix,Foxveil,macOS",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,84a05354b3d1fbb36c35bf481803604842e7e809fc7a4c1a0704d8a7ddd62831,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,87c6de31ea777258af11827b0639eadad52e990604450c6c34fd951628089686,threatfox,Mirai,"threatfox,elf,Mirai",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,8801b86415237ee54836ae3055ee5292cfde7815672a80d0f621538cc3a724a9,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,8c31801bdf12cdced258427b4f94b0e2561f344cf61147b9f3686e22538c0afd,threatfox,Unknown Loader,"threatfox,ClickFix,FakeCaptcha,powershell",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,8fb33b87a4bc4366085d52de0a1233f3f7f0c660bd9f0f89bc347c248e690c74,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,92a010752363ae126e31b5be1c21cefef81debff4385cdb332bfbbe605cabc63,threatfox,Mirai,"threatfox,elf,Mirai",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,95fc6a06f974be25bcc7736e4d8ccd7f0321ae2efc265d2e4e3b2594649f6f96,threatfox,Mirai,"threatfox,elf,Mirai",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,965c407e38dea74ecc5a1add899d2182fdd7d34c3070b30ad98147364fc00099,threatfox,VShell,"threatfox,China,exe,pe,Vshell",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,9a7c7bdd646fd266969fc7abc3f90d195015596cc48f3f534c3688895720dc4d,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,9d24a9ea5aaf1abe344f382dcc3c7db43207998abf52c59f340ba44ac7fec66e,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,a0be289423764889d8b86698f3c2e1f1ed5e441bf9823261cec74b1af05876e5,threatfox,VShell,"threatfox,exe,HongKong,pe,Vshell",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,a1f4e1745ce32b05a4429b4a7d890a9211cc40b850ff9a82ba14a3502d953eae,threatfox,VShell,"threatfox,exe,HongKong,pe,Vshell",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,a2f7a500257d101e539c012831f4343a571ad80a15ae2bf29ca7947a34c03cc9,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,adee03bb1fa598c66752aa5e2ad09e08216b9d75b1556fca454fa18e92355899,threatfox,Unknown Stealer,"threatfox,Clipper,jar,java,runelure,stealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,b0aa7b7317ae63febc7bc186ccca32bb6bec17bf48b52c497a6296663440a39b,threatfox,VShell,"threatfox,exe,pe,Vshell",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,b1ee3b799e5f714387b335d639f59ed53bdfa609e9c67d7db3189314848df2e9,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,b3c01e7b2bbc2ad3bb1006766f63795f9be337b6ceaf708399d08367a85d6daf,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,b89aa837311d320d35ed0e9e3bebd2be4f0604037b82675495f59326987f7719,threatfox,Mirai,"threatfox,elf,Mirai",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,b8e5048813ee7a73e9267204d4b4b7dfc610e1e10cd49c025d16f561eab48a80,threatfox,AMOS,"threatfox,Amos,ClickFix,Foxveil,macOS",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,bce95a4021c04c85063b93f5c40a1882c7ecacee61743718a3fff97108ed51f9,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,c0f66d17160602ba46a65901de0f6b4b11985cf2b36a1314ac0983b392243575,threatfox,VShell,"threatfox,exe,HongKong,pe,Vshell",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,c3b73e1339f1cc32cff7d9c7bee10225176fff0ea6d15307186ffbf6c7d83f89,threatfox,VShell,"threatfox,exe,HongKong,pe,Vshell",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,c59460c286ea7668cf6a8a9a3226162af744d3850237cf8b3d4db5a632b11622,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,c872b4acd2610d579d9048e2f6d7aeedbd55a94405fdac4284b1a639929790fe,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,cbb3d3eb516f41d8594787c3ec0692a74bbaf14c7ef276c3e2f9e522fa7ab21f,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,d14f7bb286dddd59bd728ab1bd6b41950c2e4766c553d24121ab46def7cc91f7,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,d3d341080e8d2510bf227b7afc79f11288af371201b282dc5b231e1ac6acc639,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,d41b4264c821f5b011ef6e36bc7df7811c97ee8e60b458c98d4a9adb57a52080,threatfox,Mirai,"threatfox,Mirai,Sh",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,d5aadfcde4a266619be66a0b06d156f644e151283856630e6cd849adcb51e032,threatfox,Hajime,"threatfox,elf,hajime",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,dcb272646c377af9c77bfc64c71577c564924ca9c9955a0e3b2374805c1b0d11,threatfox,Mirai,"threatfox,elf,Mirai,upx",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,e2a63dbd1a5792ec5cd688c897b17254efb48d5b7edc8e305bfe29c8cb1cc3f5,threatfox,VShell,"threatfox,exe,HongKong,pe,Vshell",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,e76184c06b9c8b3c3878d244cc98aebb0c58a2718ecd52a8f0d4c7c15163dd2d,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,e92bce739da026015e369305636614edcc5556ea7a6e86282a23773acd248a96,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,ed60ae453bfac13c944f8a6541a19f158ad25f1d098b388b85d494387c4817ab,threatfox,VShell,"threatfox,China,exe,pe,Vshell",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,f2496dbf11c9ada61de0e9714bb0441abeb2a5638dd3723ca85764ec534106a4,threatfox,VShell,"threatfox,exe,HongKong,pe,Vshell",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+hash_sha256,fa2c687c0fa536f17e0cd57046bea3f251cfb36aeb38240111aea4e0536eb937,threatfox,Unknown Stealer,"threatfox,Clipper,jar,java,runelure,stealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,103.112.97.60,threatfox,AsyncRAT,"threatfox,asyncrat",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,103.25.203.11,threatfox,Unknown malware,"threatfox,AOF,CyberStrikeAI,offensive-agency",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,111.196.8.68,threatfox,Mirai,"threatfox,Dropper,Mirai",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,114.55.75.175,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,115.62.34.115,threatfox,Mirai,"threatfox,Dropper,Mirai",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,116.63.58.125,threatfox,Unknown malware,"threatfox,AOF,CyberStrikeAI,offensive-agency",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,117.84.18.205,threatfox,Unknown malware,"threatfox,AOF,CyberStrikeAI,offensive-agency",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,124.222.4.5,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,134.209.30.88,threatfox,Drifter,"threatfox,drifter,honeypot",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,139.59.89.221,threatfox,Drifter,"threatfox,drifter,honeypot",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,147.79.18.62,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,150.241.66.170,threatfox,WARDENStealer,"threatfox,WARDENStealer",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,157.230.153.201,threatfox,Mirai,"threatfox,ens,honeypot,Mirai",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,159.223.40.149,threatfox,Drifter,"threatfox,drifter,honeypot",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,161.248.116.31,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,164.90.199.134,threatfox,Drifter,"threatfox,drifter,honeypot",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,165.232.87.206,threatfox,Drifter,"threatfox,drifter,honeypot",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,169.58.20.26,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,175.178.245.39,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,178.63.124.150,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,185.7.214.31,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,185.99.96.149,threatfox,Unknown Loader,"threatfox,ClickFix,FakeCaptcha",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,188.166.172.82,threatfox,Drifter,"threatfox,drifter,honeypot",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,192.238.246.111,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,196.251.69.241,threatfox,Mirai,"threatfox,ens,honeypot,Mirai",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,204.168.191.69,threatfox,Drifter,"threatfox,Android,botnet,DDoS,dongfeng,drifter",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,208.75.133.64,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,209.97.140.132,threatfox,Drifter,"threatfox,drifter,honeypot",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,212.64.1.6,threatfox,VShell,"threatfox,Vshell",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,216.167.127.59,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,223.108.168.165,threatfox,Unknown malware,"threatfox,AOF,CyberStrikeAI,offensive-agency",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,3.13.150.88,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,3.27.232.176,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,35.95.192.60,threatfox,Unknown malware,"threatfox,AOF,Cairn,offensive-agency",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,43.106.110.174,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,45.143.11.244,threatfox,Quasar RAT,"threatfox,QuasarRAT",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,45.150.195.157,threatfox,Mirai,"threatfox,ens,honeypot,Mirai",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,5.223.83.249,threatfox,Drifter,"threatfox,drifter,honeypot",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,77.216.8.130,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,8.137.184.249,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,89.167.38.123,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,89.37.100.68,threatfox,Unknown RAT,"threatfox,ConnectWise,rmm,ScreenConnect",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,94.191.84.139,threatfox,Unknown malware,"threatfox,AOF,CyberStrikeAI,offensive-agency",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+url,http://102.33.8.81:36110/Mozi.7,threatfox,Mozi,"threatfox,elf,IoT,Mozi",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+url,http://192.162.199.249/we57xj14g,threatfox,AMOS,"threatfox,Amos,ClickFix,macOS",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+url,http://193.32.204.47:8700/api/modules/hcdp/0.4.16,threatfox,Hermes (Stealer),threatfox,2026-12-05 16:00:59,2026-12-05 16:51:32,85
+url,http://193.32.204.47:8700/api/modules/hidden-desktop/0.1.93,threatfox,Hermes (Stealer),threatfox,2026-12-05 16:00:59,2026-12-05 16:51:32,85
+url,http://222.141.38.218:35748/i,threatfox,Mozi,"threatfox,elf,IoT",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+url,http://aa.hostasa.org/config.rar,threatfox,XOR DDoS,"threatfox,honeypot,xorddos",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+url,https://adobe-update-7or.pages.dev/,threatfox,Unknown malware,"threatfox,fakeupdate,MSBuild,pages-dev",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+url,https://cremolvix.website/,threatfox,WARDENStealer,threatfox,2026-12-05 16:00:59,2026-12-05 16:51:32,85
+url,https://downloads.getmonero.org/cli/androidarm7,threatfox,Unknown malware,"threatfox,fake-wallet,FeatherWallet,monero",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+url,https://downloads.getmonero.org/cli/freebsd64,threatfox,Unknown malware,"threatfox,fake-wallet,FeatherWallet,monero",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+url,https://downloads.getmonero.org/cli/linux64,threatfox,Unknown malware,"threatfox,fake-wallet,FeatherWallet,monero",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+url,https://dulmeraxis.website/,threatfox,WARDENStealer,threatfox,2026-12-05 16:00:59,2026-12-05 16:51:32,85
+url,https://f8eeb86d.adobe-update-7or.pages.dev/,threatfox,Unknown malware,"threatfox,fakeupdate,MSBuild,pages-dev",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+url,https://f8eeb86d.adobe-update-7or.pages.dev/Adobe_installation.exe,threatfox,Unknown malware,"threatfox,fakeupdate,MSBuild,pages-dev",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+url,https://lp.pixlclinic.com/,threatfox,Unknown malware,"threatfox,ClickFix",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+url,https://steamcommunity.com/profiles/76561198612847216/gate,threatfox,Vidar,"threatfox,Vidar",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+url,https://steamcommunity.com/profiles/76561198617303455/gate,threatfox,Vidar,"threatfox,Vidar",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+url,https://telegram.me/eg0ttt/gate,threatfox,Vidar,"threatfox,Vidar",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+url,https://telegram.me/scat33s/gate,threatfox,Vidar,"threatfox,Vidar",2026-12-05 16:00:59,2026-12-05 16:51:32,85
+ip,1.171.15.140,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,105.184.43.32,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,105.186.249.95,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,107.172.172.208,urlhaus,malware_download,"hta,rat,RemcosRAT",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,115.55.9.200,urlhaus,malware_download,Mozi,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,117.220.58.196,urlhaus,malware_download,Mozi,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,118.113.119.231,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,122.241.11.62,urlhaus,malware_download,,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,124.135.144.72,urlhaus,malware_download,Mozi,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,124.29.226.69,urlhaus,malware_download,"elf,ua-wget",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,172.245.246.76,urlhaus,malware_download,"hta,rat,RemcosRAT",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,176.74.105.128,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,176.74.105.135,urlhaus,malware_download,Mozi,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,176.74.107.26,urlhaus,malware_download,Mozi,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,176.74.75.83,urlhaus,malware_download,Mozi,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,185.221.64.112,urlhaus,malware_download,"mirai,sh",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,188.129.186.246,urlhaus,malware_download,hajime,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,188.246.178.42,urlhaus,malware_download,hajime,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,190.104.195.210,urlhaus,malware_download,hajime,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,190.109.227.110,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,190.109.240.69,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,195.95.253.86,urlhaus,malware_download,hajime,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,2.249.168.187,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,201.220.141.110,urlhaus,malware_download,hajime,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,201.73.82.226,urlhaus,malware_download,hajime,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,202.162.36.210,urlhaus,malware_download,hajime,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,202.40.178.238,urlhaus,malware_download,hajime,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,203.115.101.20,urlhaus,malware_download,hajime,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,203.83.186.62,urlhaus,malware_download,hajime,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,203.99.180.141,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,212.51.156.55,urlhaus,malware_download,hajime,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,212.54.86.171,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,213.47.243.57,urlhaus,malware_download,hajime,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,216.249.4.20,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,219.155.83.107,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,219.157.19.1,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,220.130.251.15,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,221.15.200.162,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,222.127.48.186,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,222.127.60.98,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,222.138.117.69,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,222.141.103.68,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,27.206.86.236,urlhaus,malware_download,Mozi,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,46.201.86.77,urlhaus,malware_download,Mozi,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+ip,72.252.227.253,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://1.171.15.140:35643/bin.sh,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://1.171.15.140:35643/i,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://105.184.43.32:36761/i,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://105.186.249.95:43729/bin.sh,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://105.186.249.95:43729/i,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://107.172.172.208/19/wealth.hta,urlhaus,malware_download,"hta,rat,RemcosRAT",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://115.55.9.200:35667/.i,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://115.55.9.200:35667/i,urlhaus,malware_download,Mozi,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://117.211.213.58:53460/.i,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://117.220.58.196:38254/i,urlhaus,malware_download,Mozi,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://118.113.119.231:42455/.i,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://122.241.11.62:41452/i,urlhaus,malware_download,,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://124.135.144.72:59037/.i,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://124.135.144.72:59037/i,urlhaus,malware_download,Mozi,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://124.29.226.69:51116/Mozi.m,urlhaus,malware_download,"elf,ua-wget",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://172.245.246.76/29/greatenss.hta,urlhaus,malware_download,"hta,rat,RemcosRAT",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://176.74.105.128:47193/.i,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://176.74.105.135:54337/.i,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://176.74.105.135:54337/i,urlhaus,malware_download,Mozi,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://176.74.107.26:56112/.i,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://176.74.107.26:56112/bin.sh,urlhaus,malware_download,Mozi,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://176.74.107.26:56112/i,urlhaus,malware_download,Mozi,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://176.74.75.83:52574/.i,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://176.74.75.83:52574/i,urlhaus,malware_download,Mozi,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://182.235.148.10:47710/.i,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://185.221.64.112/bins/netcom,urlhaus,malware_download,"mirai,sh",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://185.221.64.112/bins/sl,urlhaus,malware_download,"mirai,sh",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://185.221.64.112/bins/x,urlhaus,malware_download,"mirai,sh",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://185.221.64.112/bins/zxc.sh,urlhaus,malware_download,"mirai,sh",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://188.129.186.246:53754/.i,urlhaus,malware_download,hajime,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://188.150.237.238:34099/.i,urlhaus,malware_download,Mozi,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://188.246.178.42:62425/.i,urlhaus,malware_download,hajime,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://189.3.141.243:17459/.i,urlhaus,malware_download,hajime,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://190.104.195.210:16214/.i,urlhaus,malware_download,hajime,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://190.109.227.110:40501/.i,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://190.109.240.69:34112/.i,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://195.95.253.86:44754/.i,urlhaus,malware_download,hajime,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://196.189.197.131:58022/.i,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://196.189.197.131:58022/bin.sh,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://196.189.197.131:58022/i,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://2.249.168.187:33821/.i,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://201.220.141.110:21311/.i,urlhaus,malware_download,hajime,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://201.73.82.226:24371/.i,urlhaus,malware_download,hajime,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://202.148.18.221:30944/.i,urlhaus,malware_download,hajime,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://202.162.36.210:28934/.i,urlhaus,malware_download,hajime,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://202.40.178.238:53237/.i,urlhaus,malware_download,hajime,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://203.115.101.20:32242/.i,urlhaus,malware_download,hajime,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://203.177.28.149:51370/.i,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://203.83.186.62:4403/.i,urlhaus,malware_download,hajime,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://203.99.180.141:51136/.i,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://210.208.106.68:50988/.i,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://210.208.110.172:58040/.i,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://210.208.110.42:50215/.i,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://210.208.110.51:52724/.i,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://210.208.111.234:34960/.i,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://210.208.111.36:53291/.i,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://210.208.116.107:57750/.i,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://212.51.156.55:55080/.i,urlhaus,malware_download,hajime,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://212.54.86.171:35761/.i,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://213.47.243.57:48784/.i,urlhaus,malware_download,hajime,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://216.249.4.20:43955/.i,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://219.155.83.107:35992/.i,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://219.157.19.1:60525/.i,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://220.130.251.15:50887/.i,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://220.198.115.24:48371/.i,urlhaus,malware_download,Mozi,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://220.245.186.23:35403/.i,urlhaus,malware_download,Mozi,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://221.0.122.160:38599/.i,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://221.15.200.162:36307/.i,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://221.194.101.254:45123/.i,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://222.127.48.186:44959/.i,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://222.127.60.98:60209/.i,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://222.136.168.136:49730/.i,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://222.138.117.69:41107/.i,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://222.141.103.68:43967/.i,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://27.206.86.236:43710/i,urlhaus,malware_download,Mozi,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://46.201.86.77:38068/bin.sh,urlhaus,malware_download,Mozi,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://46.201.86.77:38068/i,urlhaus,malware_download,Mozi,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,http://72.252.227.253:50882/i,urlhaus,malware_download,mirai,2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,https://raw.githubusercontent.com/ARMANANS1218/Automatic-certificate-generation/refs/heads/main/AUTOMATIC%20CERTIFICATE%20GENERATION%20USING%20MATLAB/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,https://raw.githubusercontent.com/ARMANANS1218/Dev-Detective-on-Github/refs/heads/main/G-%20JS%20MINI%20PROJECT%20%203%20DEV%20DETECTIVE/assets/images/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,https://raw.githubusercontent.com/ARMANANS1218/Digitabl-Clock/refs/heads/main/Digital%20Clock/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,https://raw.githubusercontent.com/ARMANANS1218/Slider-images/refs/heads/main/image/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,https://raw.githubusercontent.com/ARMANANS1218/Weather-app/refs/heads/main/Weather%20App/images/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,https://raw.githubusercontent.com/ARMANANS1218/docs/refs/heads/main/api-reference/endpoint/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,https://raw.githubusercontent.com/Alok-AX/portfolio.co/refs/heads/main/image/blog/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,https://raw.githubusercontent.com/Isaiaarasan/Distributed-Rate-Limiter-API-Gateway/refs/heads/main/distributed-rate-limiter/gateway-service/src/main/java/com/ratelimiter/gateway/domain/api/dto/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,https://raw.githubusercontent.com/Isaiaarasan/InternTraining-SpringBoot/refs/heads/main/Day_5/springbootfirst/src/main/java/com/example/springbootfirst/config/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,https://raw.githubusercontent.com/MSCPerera/SHILPA_Institute/refs/heads/Selection/Properties/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,https://raw.githubusercontent.com/Neetesh-Rao/FolderSnap-Extensions/refs/heads/main/out/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,https://raw.githubusercontent.com/Socheema/js-mastery/refs/heads/main/js-mastery-codewithay-main/02-Javascript-Fundamentals-Part-2-Section-2/Javascript-Fundamentals-Part-2-Section-2/end/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,https://raw.githubusercontent.com/Socheema/ticket/refs/heads/main/templates/components/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,https://raw.githubusercontent.com/akashusr/akashusr/refs/heads/main/assets/public/fonts/fa-solid-600.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,https://raw.githubusercontent.com/aymaneelmaini/EazyCar/refs/heads/main/assets/images/booking/png%20cars/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,https://raw.githubusercontent.com/fujunzibo/mt4/refs/heads/main/HedgeArbController/obj/Debug/net6.0-windows/ref/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,https://raw.githubusercontent.com/iisalazar/orleans-todo/refs/heads/main/GrainInterfaces/Models/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,https://raw.githubusercontent.com/iisalazar/realtime_geofence/refs/heads/master/lib/realtime_geofence/collection/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,https://raw.githubusercontent.com/iisalazar/skills/refs/heads/main/codex/tailor-job-resume/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,https://raw.githubusercontent.com/tharakasaranga/Airline-Booking-System/refs/heads/main/nbproject/private/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,https://raw.githubusercontent.com/tharakasaranga/MyPortfolio/refs/heads/main/images/My%20Certificates/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+url,https://raw.githubusercontent.com/yogeshtiwari12/npm-package/refs/heads/main/temp_backend2/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 16:00:05,2026-12-05 16:51:32,85
+domain,anabelee.com,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,arxplacement.com,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,auster.in,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,befferlands.co.uk,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,cagneyonline.co.uk,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,cakesforallreasons.co.uk,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,carolinescrafts.jez444.com,threatfox,StrelaStealer,"threatfox,StrelaStealer",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,casaconceitomarista.com.br,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,chmcdc-edu.com,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,chochyyr.vip,threatfox,WARDENStealer,"threatfox,WARDENStealer",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,crcorporativolegal.com,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,d.banteng32.org,threatfox,Vidar,"threatfox,Vidar",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,dicasparamicroondas.com,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,digitalcard.ae,threatfox,ClearFake,"threatfox,compromised,etherhide",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,digitoolhub.com,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,dishiarajewels.com,threatfox,ClearFake,"threatfox,compromised,etherhide",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,fixifyhomesllc.com,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,gecnclaser.com,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,goldminemobile.com,threatfox,ClearFake,"threatfox,compromised,etherhide",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,gurutradeacademy.com,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,homelabnode.qzz.io,threatfox,Mirai,"threatfox,Mirai",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,homeworkonweb.com,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,i01.banteng32.org,threatfox,Vidar,"threatfox,Vidar",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,incomeforbabyboomers.com,threatfox,ClearFake,"threatfox,compromised,etherhide",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,katsah.com,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,kidscollage128.live,threatfox,HijackLoader,"threatfox,gskill,gskill compromise",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,kl018.com,threatfox,Vidar,"threatfox,Vidar",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,krazybulk.com,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,lacibekpressofusione.it,threatfox,IClickFix,"threatfox,BSC-testnet,ClickFix,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,lanestalanguage.com,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,lumierephotobooth.co.uk,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,maadavash.com,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,mayilbrandrice.com,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,medescortint.com,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,mediaanimal.tv,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,mexmon.in,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,mksconstructions.com,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,motqn.art,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,northcantondentalwellness.com,threatfox,ClearFake,"threatfox,compromised,etherhide",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,orcascrackers.in,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,playedmedia.com,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,privatel11ayer.com,threatfox,Unknown malware,threatfox,2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,programcontrolsinc.com,threatfox,IClickFix,"threatfox,ClickFix,etherhiding,Polygon",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,propgeniee.com,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,reptllsch01.cc,threatfox,IClickFix,"threatfox,ClickFix",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,rezyryzy.vip,threatfox,WARDENStealer,"threatfox,WARDENStealer",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,rumahtanggaproduction.com,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,rusperchurch.co.uk,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,santa-hidroponic.com,threatfox,ClearFake,"threatfox,compromised,etherhide",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,sarih.dev,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,saturn-cafe.com,threatfox,IClickFix,"threatfox,ClickFix,etherhiding,Polygon",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,sellbuzz.co.uk,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,sheisryan.co,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,simonefederico.com,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,skywaylife.in,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,sosoart.fr,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,tagnetwork.com.br,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,tajeshveda.com,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,thebetterknownagent.com,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,towbarwarehouse.co.uk,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,travislsmith.com,threatfox,ClearFake,"threatfox,compromised,etherhide",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,tripexpressae.com,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,trtchandler.com,threatfox,ClearFake,"threatfox,compromised,etherhide",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,ukuleleheart.com,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,umttlsche01.cc,threatfox,IClickFix,"threatfox,ClickFix",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,upsc.ind.in,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,v.kl018.com,threatfox,Vidar,"threatfox,Vidar",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,vinacalcolombia.com,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,vivamex.ca,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,wut1.homelabnode.qzz.io,threatfox,Mirai,"threatfox,deathstar,Mirai,nubila,port-8114",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,xenexstore.com,threatfox,Unknown Loader,"threatfox,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,y.kl018.com,threatfox,Vidar,"threatfox,Vidar",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+domain,yarsonimportwwc.com,threatfox,ClearFake,"threatfox,compromised,etherhide",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,010e25a980f5736edeb94bf200e70eb9c62c5e297fd88ba226b57aeaa52e1027,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,04de1f05e88fedc0a59150f28a9309d5fd9261cb9058c8e9aa988f16993f52c4,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,054b546443f5b723c3232145af3976d504750032fdc3cffb68b4d4af16038216,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,05c368a05cc0d6a5a9cc699e2b3408fac20063acb4ae0b842ce7f015ab8b7b26,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,05e4b04f5cd6c1b07e55a9f5e9583a19e3796261cb999a506a92d76e61de6fe1,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,05fc5a3bc0c2907fdfa256f867de429f88a298502fd0872b82fd86402bb12fe1,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,06771229f755ec5402b6201d442670c014aaf293cd779ead3c28e8644bf33725,threatfox,Unknown Loader,"threatfox,Loader,macho",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,06bc6b7a02ac265238ceb0a27bdadff4dd9fb0f56967cd574b25adc4a1a87444,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,06fd3a07fd5700004b9fdfa85979a0de8a94129f527b229a8e227f7339ce46f0,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,089551b02d131b4d3bdb6ad9de6cfafb2cf933850d43d554b6ba8357d829133e,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,08b732e6690b4940d17e565cdf296ef5be774d25e2e33b3dbf1ea14d2ae17913,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,08f97965788d9d821f0adcb83e342b37fae12531a1729d5db32bdf143a6dd94e,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,091fbf2efbb175c4271d156b20b33223cce9e3826c16fee9e967a8c867cf7152,threatfox,Mirai,"threatfox,elf,Mirai",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,09e566504a27d5a4f472325d098b1fd435c697585d5f7e04c906b42986633400,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,0af7697f57fdf1b05a44bb55a015f719debbc6484b2f8e15e5b9c4d878367bb0,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,0bcf05e4e63fd3bc89a4ac32876c40d923cc97df88d30c0f7accd47b7adfbd75,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,0ccd994fed250f4f99d1e6850ad6f4da58790966756f8006da68b0d3d1f1a04f,threatfox,AMOS,"threatfox,Amos,ClickFix,Foxveil,macOS",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,0d4327dde5b20fe74d7af81073a70ecfe2014767a88822111d557cd1bb4cd1e2,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,0def0b363337ca1d06d068c8df06ba8bbd9dcfec8b91117643c22b842f37a063,threatfox,VShell,"threatfox,exe,pe,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,0e41cbf018de1dc1679ef10bee25a3cf413ce5fdd57d4d5ef9d7f5468a4c2c69,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,0e55fef301daa93aef54ed05c87d351b69aceb384a6b63fdbb9258c354da450d,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,0ea1b485b66e6388fd70b3c6ebfa877fe52fd498e273fbd8700f0a9b91cd5df2,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,101728dd7f3a84ed4efa4574423c8732f0011dadf8ed7210f1cd0be97328fb53,threatfox,Mirai,"threatfox,China,elf,Mirai,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,107dd9b95991fb8d929b0bb6f313dbdfc2690aad23cd855954e02d1941fbaab5,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,114c7c072cddd0e75c5bcb5da63d0e7b237f6e26fc08982cb69140e6a956997d,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,1151cc657b4006c65ea9beecbdc0b2d39541d7ac785b117ffd83bc40a431bbfc,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,11ba29e542e7e5d946eba64baae0f7530dd6fa6a96c371de3aac6d2f88511830,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,151557962150ff5d35995324bf138082fe4a818976a8c53c633d18397a63fd4a,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,154a4b6c390798f6994c81547601393774404ca8f73c0b4dc7f8159263b58e6b,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,16707c769edbe472944a2d4125ac9de3aea32be677cc32300afd5d9d11c7c40f,threatfox,Unknown Loader,"threatfox,Loader,macho",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,1749aa5150749be13f3685f46522bb886ae19c3de8e26f06a4771099cdb995c0,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,17a185125a919d9281b7a27c72e36872703bdb0f067911d5c961c4215f69d526,threatfox,Mirai,"threatfox,elf,Mirai",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,17dd9ed05ec3f475993b82c12ce2ed160497e9e6b4b45c43e82475793314be2a,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,19487377c11ca4de3a541a11a651562391f01ecbd8f45b34d4c06b699b382da0,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,1c9c82ee8b8afceb8525b464de3a41b85c1807e33d4bd40ea59f2293a18ef651,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,1cd9e78c11b0eaf634dcd0ed7de0c2a2f2b554c982d502d9d19c5e6a5ba70997,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,1d02ec0580f90fe9a944469d11168b3c97a165058ed49fdf26098b679fca98be,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,1f1fd39df8d91ca718f1c45845acd174d621f838c32fb7a8324f430c751e8405,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,201b26e57c2c7a7484fb2e6b5e3c5eb4bd7c90f7badd25a07299512feee0d6a8,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,208c1116e5231665b93f6fde9c6134d0992958950abb25ab1aa2416236b7f5be,threatfox,Unknown malware,"threatfox,gskill,gskill compromise",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,20ed23ee5f6ed24be9be433c91873e6326d46adeacc6318af43b473aa134dcf3,threatfox,Mirai,"threatfox,elf,Gafgyt,Mirai,Torii",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,21ac9434a4087953cee124636f37c9dcfc9d160e5342016d3ac0b158b65fc79a,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,22921d19bcdbc4c4cbd6a073f8753793c1ed10159785e7be414d8834a0ac2011,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,22a5f943089bf00243873ca3e160bab329008324e12566e88aea3f9998208886,threatfox,SNOWLIGHT,"threatfox,elf,Mirai,SNOWLIGHT",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,22b9e31291cdf7343298b0c3181273a5d78229c3f2a139ef1e1437f2a02c5b2b,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,2468d320e40bc17591fcbcf2f2037e5e6faf8f2e14e713bd135fa36cac871b61,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,26a354e378c3380148c6da6a92e3bebe50f993a9c9461a761f18b67788871ed5,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,275816241358b7bb7c0e977690f614e78cd7c5946658509baeb7f95088104f94,threatfox,VShell,"threatfox,China,exe,pe,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,27707a4557a3010ec977f3a5f3f3526f802deb2873e6dc2fd4a1b45f6ed518eb,threatfox,SNOWLIGHT,"threatfox,elf,SNOWLIGHT",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,288b35cd7e0a0e0357de0682dbe8464d2dfd3c363b01b5401d0c8ef7bf917eca,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,2afd0a188247f196cfc43425452e597dfd51b52c2f656c6b17119b7989258e3a,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,2b19fe30b17d30b17dbc5b44d52d0d8dbfbf08ae346418e7b0c12eee6f07bab9,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,2b544e7e70e54a1cb835c986102813dc0446b5b1b09aec57c1d74532d8a07ba5,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,2bf87f02d1bb93422275a1f2bbe1bcd01f44a89fc7d8cb7906afa2c3b5bd78f8,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,2c63a101bf8f7f644731d6c9e745b5c9e89d8246fe8d921f57d594ebf9c33819,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,2cf4f578d1c63c099200651160edde460233bd70b21fcc7bc630d4cc425675a3,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,2d035d109fdff398fea4f9010558edd9dec590263de03ced2894321cd9e45288,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,2da0be965f3f74b91614c3d61bb6d32c09dddf0eb807d8f29519f52bd8080ad3,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,2e46ccddad42722557af099d06e7f6628e2cce2b357f93b3b11a853ec66dc68a,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,2f283007001c1b0ed13848762a700f2a05bc5a421762b5718190d148bda8cd64,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,2f69cd3791da5f39b12e853039d3d3e0b60968c41ec868f8357ab9545a8c0cf5,threatfox,AMOS,"threatfox,Amos,ClickFix,Foxveil,macOS",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,2fbfe59305750f1d9b3e3ada4c0aa41e2d9ea2f6f33cafe9472e4503f70be4a7,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,3154979d729ac74f59ef9ab22b5a36bf619b3a3930df286a6907954bba3ce87e,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,32376eccbd8bb882e7ef19b865f7fdc02763a592c31d5113df50eafc340d7da3,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,3345d14bb647db31ad51f72e7967986a16d8d1088764c0018490e685c73833e5,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,345b234b5c5f75470eb3ae4de3ff4a15adc288dd6ad451cc9058b3065d2459a4,threatfox,AMOS,"threatfox,Amos,ClickFix,Foxveil,macOS",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,34aeebb1f865d86841a8767b723c3f394213ace66b35021a0e4f78000a2830fb,threatfox,VShell,"threatfox,China,exe,pe,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,358fbd6d5a227b91d7357a1073f7a85feb1befe670e83a3e9591b8178c94afb0,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,36a467bad54fe1f17f049b9c77c94a42df4a3818f1130a1b9bbd0d7721f84841,threatfox,VShell,"threatfox,exe,pe,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,371252d957d1e5e06f6b19039d3ef3ab8f4f6c7f9f8e09fbf33792b0b4c88410,threatfox,SNOWLIGHT,"threatfox,elf,SNOWLIGHT",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,385b101339a6bcabea0b8a16764ec5d2327734c4f5534de2594bb1c0b5bcc066,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,39f6c5737ccb3339a2964a38694c80492c095da069294eca2b9ee38e84a3b830,threatfox,Unknown malware,"threatfox,gskill,gskill compromise",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,3a29690a0919fe1bee11272217111485d70e8a669dd2e8a62487c299f198dc5e,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,3a5764c761ab8a72977286510228438dd64d27620960f3aecee9037608dafd0a,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,3a80d292e526d76359b775d9a6f8f582b80b4e10c8f4bb132f062e4a211a127e,threatfox,Unknown Loader,"threatfox,elf,Loader",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,3ac494b86a93cb54890a12425639fe107abbe7a2e426bd2abbb7b17e4965d37c,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,3bcb7e6fb17dcc9945aa99a3426ba771874e92f0680409bcef37152d18f5510c,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,3f106eafa4c5b3d36fb63f7382776272a4f295245f77b23b465202da5de9bb4e,threatfox,Unknown Loader,"threatfox,Loader,macho",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,3f5d8524defe9ea31c69930cdcae319c24fbb770b3a3a26be4d41983634279ae,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,3f9f2f035749392be5e9faaa234a5abbc341ac929cf54938df4597880dd9200e,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,3face099d54ca2960375b4b1601470e1853679bc8f23df89775a943fa7c79549,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,4035aa7a38ffd735b254923c5c53f15cdfbca70ecab214a454fcfe14f0c2b26c,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,42575b0ee0375a023d4385208dfbb5de713792db85e97042478abe0498b136ec,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,42da2ff1077b1f8b1dbee152d90de5d9ba2791b5d89cbf9e84b665aadc198f00,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,434af2c1b8dc47e18793ef9baf7bc20887a0dc01ee5c017d02b06615509263c3,threatfox,VShell,"threatfox,js,script,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,4388766ab9fbfb7d4e49d25fa8b92e11b5d06d350ae9597cbbf1598fd264c521,threatfox,SNOWLIGHT,"threatfox,elf,Mirai,SNOWLIGHT,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,445f229aa033681d7cca018c703178d9b59f47fc498fb7f94cff8ace2d833241,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,462c65d9caf069102f3f99ab0d6eac7ddc0b0ed86a59525b4c88da49b8a4c22c,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,4881f86bc9f56b19d66c1634b34a9437c9372c363af26df34369eaf1657d4dde,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,495cf4ddddc32f844daad16beec9afac6939433c7f7567f2ddf3aa4877f603e1,threatfox,Rozena,"threatfox,exe,Loader,rozena",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,4a1b0e511731b2fd5d5dc65055ca4a46bbb4b003a0bec6d7526c105ee4ffc6c6,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,4d06c6055dec10012d71b1aecd508f404f954678b747130072100338bfbb924f,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,4db045b6ab42509654a0ce2ee33dc0363445c94697346037c9443cc9680c239d,threatfox,SNOWLIGHT,"threatfox,elf,SNOWLIGHT",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,4f5a220b78a491782c70b2d2c21e9db0e08131abab02e5800ef6f06604d1b078,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,4fac1466c4bc4e59152cac51fbb12ed8bff6c6e315965bc0ee8abde46286e1be,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,50b79952b77d9a679f4518656ed0ef65f1341f7f7d72e9144bc67f710644a88d,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,50c51812dca2bda66c6234b38479d341ff471a8f8c1e9014516eaed2ac336586,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,518515ec8f4197d87fb9d81c02ae87c9b6907a1783ded2a85c19e1ac9c61401a,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,520a9ae639c0fd504922c899bfbc1ae60e510e4cd7fd91529a6c19fd7296a6d5,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,552619e485f458d58ea125757d1dac21a3829b3b04e8ab36fbe327c0a6a03dec,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,565d1b03c8ba95eb7f50fbfee2f6ef8c2b02d0c93de76378fc9dc14d4cb2e5c8,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,582cf252bdd872af67905f6a582361ff982b4643deddb366f244d976a2bed449,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,58830ff35436793473fe3d024ca9d5f909649e719516b21bcd65d631efff1c69,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,595fda69ea635e17d78aeb72ba89354407c3b55da6552d31dcf12348656fe43e,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,5a654eea2b886b29f6287dc6a94fd2961a92035071c19d39f25051c505f2ee6d,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,5baeaa8cccd9a0b92e7b087ac80897423c64b0a5b704bf2ca4f124368d3759d2,threatfox,Mirai,"threatfox,elf,Mirai",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,5c3ee88c5a20baa0fdbf377e2a961653286aef6344928abe651410117b68d21e,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,5c93bc818e06bc4436db776ca83b66beca5b2241ff66e088aefc6b2a190f30eb,threatfox,Unknown Stealer,"threatfox,Clipper,jar,java,runelure,stealer",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,5cd5d2f51cdb667f1432771113fe360434d389ed766e4d1f3dfde06947cd0c7b,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,5cd94ea473e7769b6591196abc2558f5be40957583fd004b73dd776d876f6a90,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,5d1a1d0ee2a95214c2fb0ec5b8cb57dd5a607c6d219711128e2445f2e0c62fe9,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,5d858179e05be42e5d87eafdaa2962c3a182ca69e2fd6b7cee7bc8057c27c73d,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,5e61f97ff326a0e883a15436b5e776e86fb0dc78b397effe9dad979df9f94218,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,5efa0151ebc9620f1362ef525afbd50705471cd213e1b2f479d6bd7d36450601,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,602a7949a690b4023a70300e1ce039e4c21fe637dbebd4a38aed604b0e06cf1c,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,60bdc2657050a09ae692dc1e9e7c885f2a60c22a4422de3220981ce314bf2046,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,60f292511034e5dadffbb0d1e42882ee23f78af288b53e85882892079c70b426,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,6267b1d4426ae0b2a2035916ef449901d4772a7634566f8c359e4ac010bb8bf6,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,62dba78b2d8ff2429a4d18d14c3745d4a8157d61a04852c97cea4d617a7d4e40,threatfox,SNOWLIGHT,"threatfox,elf,SNOWLIGHT,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,62febd6de15a68d4a4f779e435febeb7a81f100cad44f27c69bcc658eceffdf2,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,6730fc741f60628145345473231de86bec5df768a7fd41391e5a7f3ce560291e,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,6753e66c30b66eba6005ab327a53cdf5700e247273c7ac83b2e97d9e99d6b884,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,675e60d330256e3c0fc76b68b02f896c5d137f4c268e79c66fe3e7557539098c,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,690835413d077ef3353cf3eb63b1a6a530f8f163bc6209003c4596cd0cad5da3,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,69708c8fb57864c93856094a8402769b994375b2b0edd83b4ef7af60098f6135,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,699cf4afc5e0b75c01ff690355e0e8a10f1df42a17aa1e344ec8ee961e71d273,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,6a909c06f952f18c322e0569499a91c8585561b865bbf79202389fbc0af991cf,threatfox,VShell,"threatfox,exe,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,6a99b646158d9dc0909aa8bc4a2973cb34e5bd932b45650714a71cfb24658f3a,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,6af788c065315edf505ea7eb8f634ca7cc7ba4c3987fbc9f5b8e89c0b05b2178,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,6b61f887de343d188fcd909ca0a748709c1033e55af69d62e48b56599849060d,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,6c1a58dbf1be4c55b4aebd7cb004398020ddd519b21352120b65a4e22ddb7876,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,6c9be76ec9f12e029f64a0dd513a53b95bde8fbc643bc5b38597a0448099c61d,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,6d247a3278ee3906c6f952024a95b2f1037591802c73c17f4fdb331c9d3b6984,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,6df5e53d29ffe59a7609ebefcbcc426a28ef9da6a07faa73752252ffe1c35d99,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,6f9817b70805acdaf805cbe1dc484cba5d5e0c69a12162adb904b17a51620a77,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,70181af534d3474d9cf36b1e860b6140fc855043a95299c3588b46344a96e22d,threatfox,Unknown Loader,"threatfox,elf,Loader",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,7115095278dc184152e9f4bb1b8bbdf4f3c39b861b723226d3131066b063bbab,threatfox,Unknown Loader,"threatfox,elf,Loader",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,71bcc0ca2ee2647c72a07c18655b23cd689bf36352c91c2539e31c3ad5053f41,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,72ab40054099bec054d3b0cd06705725f4a2f43c18116ae2beb5004f2c1b8491,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,72c095b5df172c91568f97687e6277e3bbd0c718366c7c8a89cab263a02a66d4,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,73a00af1f6ec722c7199617d4b08f89425155fbba7c90e5c7ee2e2a2cd5e739b,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,742507cf29a34ffb4c32f1940a270b7623f60dd1d15c082a9429e760e2c2c7ca,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,748e5aa4b41f8324113587d5c579898b166db4f9bb3d4c915805f1c38496f9d4,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,7511dc51bb87d8680ba5f0bdf42ffd164ee6388eb5d8b5d2f594879cb0107ed0,threatfox,Unknown Loader,"threatfox,elf,Loader",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,752cbe84edd0def0dc641471012728039b87a43e1be695cbd0775747576054ec,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,75626b0034dd61c03af51d7b4c9a49a16e80efd91d39f1f0afc468e37d63ff90,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,7590c2bb2cf955c854573afd15da12a6aa11059c053a7421e39bc6afe33b43bd,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,76150f1a49fa35d7fbc89e4d320dccdc1d0277f0d691464ab29c5e2e86ede01f,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,763c6dfdaced8476fdbe7f827f9e1b8ebe35d4078f7f6f9502a17b2b06ef26a1,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,765fa4ea9a1d2c5619327058b092a96f1cfb0f0083d17dc113fdb7b1495ef4dc,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,769a8c847658f60d886c42608a1c063fb6947501942357002fc6be927688efa6,threatfox,SNOWLIGHT,"threatfox,elf,Mirai,SNOWLIGHT",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,76bc172b992694a8d7e7e4069eaa72a403eae3c5ce63865f3e33f1804a0e117b,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,776fb6178f521c2438b8a6b1243abf86cd8024b944e319484b366ff825cfb9f8,threatfox,VShell,"threatfox,exe,HongKong,pe,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,77bd9a1f9e911bddada8638cc8652469daf6d32bd4713fe2762710c92a6d5e97,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,77bded9f5211a092dee7a36d702139e5bcb1ab69446e4ef0b8939a3db3eee14e,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,7804c52ccf63b51dface7d8ed0b6b9e7cc9d5792771f4f9f833099a893f11fd8,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,783284def51cacf10c9ef698020a99f7d635a477f14a3737747cefceb3284245,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,78b80d212911327307cbe16289bf9f223b2c722c6d54f45238a54a0cefb200a8,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,793f15b7208202754435ac17642654394048e316de76d075d8bbaa1b15521f4a,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,795b8c649d2005e2512537852eb9d89e12555dac6f3f824f0e84c7688422625e,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,7b19226a1aa79cbe520dd1f332c0d0e38e2ec4d0b134fae1599e199a8b0cbfac,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,7b5dac8ab944d62ee4fdf08cf195d14a41430ca08d385e97873c730ae278a6fb,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,7b5dc40afd64b46aaf1db40ae78be0923edf5836f785b5eb94435bae172e16b3,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,7c22795c3acbd983755935dd6917e1e86d312554f49a2054c6596907f364d42b,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,7ce8580a8b3288576a3f63806c7dee8644f21365bb5f1983596e6283c9911838,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,7cf770ec6e76aa652fa49b885013bf67ba2b3c42e72d2798a2f2549df77f1536,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,7d45af354b941319b65a0a43ff7c91464732e7adb1e1ef2bcf595d2385888af4,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,7d58272cfc0200b0c9d5cee5b31c03a4086af9ed2dd7462a2d242de7467215e1,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,7d7c0526d9788d42a83f4401e6a98953fbadc9886af36db72d5c5aa5ccf9b782,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,7da32c8e00240221b274be6842047feb8e6a74dff8d77d1d1939ed33ea4f5a3e,threatfox,VShell,"threatfox,exe,HongKong,pe,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,7da378776fda7707d709035f10f0f08b28bd088b6f39c58aefce47bbf0bfc145,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,7daa8695afc832d2c99d7145be19d4944b348aacf53deffa8491302c18ae9577,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,7dccc8dc1722c09311c6a2b0ec4530786535388ad8f40ef52bcc6cee03f9cde8,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,7ea609634867c64dc35ccee4fb0812f77485b38041faa0d6b3badcef14cbc824,threatfox,SNOWLIGHT,"threatfox,elf,Mirai,SNOWLIGHT",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,7f8a2215d63d091258e910fb5291e27bd9e95673480fe64435d130b905922cd1,threatfox,VShell,"threatfox,exe,pe,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,7faf864d78ac55c262d3dcf6f4440224021bc5e438d355898fd8979f4a0d1df2,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,80b402c8db986d82bd7722a68f4610214b9bb6526adfc07cdd1101aaa5e58e25,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,81d0465410cb58047df427cce2a282b316943fa31a5196e8ead87da3449a7f64,threatfox,Mirai,"threatfox,elf,Mirai,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,821c22de15cae07972eb8dc0b825e8273f99d9ee325f2cd72a032e2ac3a78990,threatfox,VShell,"threatfox,China,exe,pe,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,85409075ec76869dc8b5341f25036f39e07953e49bac21d91a1ef720d3ef5634,threatfox,VShell,"threatfox,exe,pe,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,863192afcb5105a89ef7e0bfa6f07b55709a46410201b089fc335ff801e4ad44,threatfox,AMOS,"threatfox,Amos,ClickFix,Foxveil,macOS",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,86817e1e2ad269b3e788767aedac466ec6bf3dd22cacfd047f1987c67ae7c81c,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,875aaedc9ac9f674b14ec4ecff50cfd6c48763c0171562ccca88819f61adc712,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,87882977d6708b40b538e92eb1dc926e486aa31b7214ca9e2157636b2faab2b9,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,87d2825d66b97365ebe27fd4e735ae2fc44ede496fac7f5da0485d114ea9af3d,threatfox,Hajime,"threatfox,elf,hajime",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,882b66ce62d28939c4ddca1257ec64dff3f0f04609952e049dbdb2a22339e037,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,88c3687c4a76c7c6c34be92cfd1c7848ca52122c68c81dee6d20f0e74181f919,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,892c37c0c3549abedffc52c2aeca3312785e37e7f9bb6171b9fa42d2c12bb505,threatfox,Mirai,"threatfox,elf,Mirai,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,896d0264d4e140759ca909f190acca28ea15b8102157aaad4b2f557c12883948,threatfox,Unknown malware,"threatfox,SnoopyTriage",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,897e73390e048a3ecaff398e3873bef672f21bc108e7680defe9dab84ed239dc,threatfox,Vidar,"threatfox,exe,op-2026-020,upx,Vidar,WIN",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,8c0f2a61a6e3cbf89332a5581842e7290e335e339708272968f87c40c9f7aca6,threatfox,Unknown Loader,"threatfox,elf,Loader",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,8ce826e331b22eb099f375a3fbdd1ed1df32bf13ce108e0580b4949c033071e3,threatfox,HijackLoader,"threatfox,exe,Github,HijackLoader",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,93221bc1a127e4a22a4fab499b17708f9f0ba990ba010c10c6920d342e836fed,threatfox,Mirai,"threatfox,elf,Mirai",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,9489542f4612081ae385d24d05bad666048e61f02aa1cea6d306ea4e24d73b8f,threatfox,Mirai,"threatfox,elf,Mirai",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,9920a50eebd12fb51e0fe5bcd8895e45a6fe52bcab4c12e4e43370e87dc78b97,threatfox,SNOWLIGHT,"threatfox,elf,SNOWLIGHT",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,9a19b58d20fe10be21a821d4b2a13275e954fba20b8fd0e8e2430ac6712c7261,threatfox,SNOWLIGHT,"threatfox,elf,SNOWLIGHT",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,9c5c990627ffa0852be19dd525c2a673eda52709f35aaff5ee54285d2f7148d9,threatfox,VShell,"threatfox,exe,pe,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,9f6e40385e8726390fa0b30414ca27615eaaf361da6fb580b12a01c303fa881d,threatfox,RevStealer,"threatfox,exe,RevStealer,stealer",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,a2905ad22a665bf052c2f4addf97e5bca2f1c7ef3b22d4ede960b8821cf3c037,threatfox,Mirai,"threatfox,elf,Gafgyt,Mirai,Torii",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,a2a829c30959a37b3e2110046957809be18926e9861d2d784c8e4bbc0a81f6af,threatfox,Quasar RAT,"threatfox,exe,QuasarRAT",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,a3675628e10b72865c6d24005567adc35f64becc54aa1aa53bdb9e8aa12d2359,threatfox,RevStealer,"threatfox,exe,RevStealer,stealer",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,a5265a454a68a6fa8e561995097ebc4bd046d8fbddc5b2a5227972bdc69f4509,threatfox,VShell,"threatfox,exe,HongKong,pe,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,a942897a25735f1415de484e70256e4e626cfd163a7023246328cd9a3debc8f0,threatfox,VShell,"threatfox,exe,pe,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,a9a1c7183b239b192208d8269acc10a0d5864412236e0aeb55e4ae8b7e2b5378,threatfox,SNOWLIGHT,"threatfox,elf,SNOWLIGHT",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,aac1cbd31b3787d325a59258e16ba31be13d4e3ac0649e1eed30299ac90d86ae,threatfox,AMOS,"threatfox,Amos,ClickFix,Foxveil,macOS",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,abe4567014dcdde255bb8d0de7ac8fcc950d36b27eae2b7396828b9cb57ad98f,threatfox,Unknown Loader,"threatfox,exe,Loader",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,b0570f369092a09aebb96d37053ce259dfa34a55b4b2ae78c7298e8261f463da,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,b156b9ea0cb7f73bcd8bc7371f7459fae737e01ad714ee9e08e3edc81ecc1899,threatfox,Unknown Loader,"threatfox,exe,Loader",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,b3eba25a47960d96058e4a49e8c959cf0997fe6b978ec1cc648d865aefc6cff9,threatfox,SNOWLIGHT,"threatfox,elf,SNOWLIGHT",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,b4b8e2f7661ee9a487248f07b31f432be1a42b23530e283d060c7b441dfb52ad,threatfox,VShell,"threatfox,exe,pe,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,b6ee48d964e9031dc809b1d416f0fbb017db87a940e7ce9c8765444bdb4b4b0f,threatfox,Quasar RAT,"threatfox,exe,QuasarRAT",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,b930c50d270141f004c0dae78dfd76f34c3ea8c21945fa588636369189934621,threatfox,Rozena,"threatfox,exe,Loader,rozena",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,b98f98488e3e220cdb331df0391b790501c07f6239b58b2acc6a5d70e2798de3,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,bb0ae6158a00601bdc1c6adc0f6e9f068473dfea078aeb30b8204ba0f324146e,threatfox,Unknown Loader,"threatfox,Loader,macho",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,bb584f12db1a0d52bf084b09baee85648a002bcd9e68ce192b1883bbece9e040,threatfox,Unknown Loader,"threatfox,elf,Loader",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,bffa2623c062fdbefde492f8c2b2929a15723a247b8cf64018c34bbe007214fb,threatfox,Unknown Loader,"threatfox,elf,Loader",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,c1216135b03898debd9c350e7ebe6938f9c90e2f87c401a343b551a3a6e8b75b,threatfox,Rozena,"threatfox,exe,Loader,rozena",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,c250fee7ab3a4f86249f7a5c25dfe59fbd326eab294fbfda98fc7d7844bd8d5c,threatfox,VShell,"threatfox,China,exe,pe,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,c4a4cea254482ca3a2b0dbc34f1ac928be6aec086470694fef9ca6081b50b6af,threatfox,VShell,"threatfox,exe,pe,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,c4e765016ac5dbf9ef5b76a18f703d97a0d3ff45038f6361356754d3aa2c8408,threatfox,Unknown Loader,"threatfox,Loader,macho",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,c5f6b533303f13539c5b31b3e7e9ce5edd6d4a4008ba7e5f01dea566ff9e8b90,threatfox,VShell,"threatfox,exe,pe,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,cfda895de1e1b457feaecc8ef3c52c3c56969f0a2a1314f0b50246b184174cad,threatfox,VShell,"threatfox,exe,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,d2b984e2aeb62637888a531bedb7ee3042bd1daa42a0f6f8e7bc8a437592c75b,threatfox,Rozena,"threatfox,exe,Loader,rozena",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,dc138598ffaeb3cbd2a131e2a7f22b5d8e75bf97e8a4287eff8bb15d37f5a954,threatfox,Unknown Loader,"threatfox,Loader,msi",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,e6bf7bf834d43c773c3366ce286b4113f9052e4d5ddb71b53f8948478d45a70f,threatfox,Rozena,"threatfox,exe,Loader,rozena",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,e6de190937affb550cfe5122dff14e4c6e244f2ed88261c5aacb6504bcc1a7aa,threatfox,AMOS,"threatfox,Amos,ClickFix,Foxveil,macOS",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,e7f8bcc583dbfa4032e29c4f625e01efe30c7b94fb7851b3e7b72b4a16af0bfc,threatfox,Rozena,"threatfox,exe,Loader,rozena",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,ea141f279eafbba89fd8692655c45d95f7af19d4720aecbdb32273a275865dfa,threatfox,Cobalt Strike,"threatfox,CobaltStrike,exe",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,eb611dd4562cfe4f37b0696937f456f5d0f46f322d3001d06c199cb9c2cda264,threatfox,VShell,"threatfox,China,exe,Loader,pe,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,f1b0bdcac5811be721b258d248ac9173be196b0a081d9dca870bd8416b0fb4af,threatfox,VShell,"threatfox,js,script,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,f7c0ae52d9c70c500da73195e897c31723ad8ba378857b1cbcdcedf4d2369a1c,threatfox,VShell,"threatfox,exe,HongKong,pe,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,f90a44aabb15513f7fcdf74c4a43a9530f77e273bfe34420e501075c37affc67,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,fa38d3686b974607a82b727ca11ba469a3ba118df4e58c54161174567465e531,threatfox,Mirai,"threatfox,elf,Mirai",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,fbd66ea44e33220307de74ad7bdf4bbb6a99f00d8d569f0d5994caf9ee5da344,threatfox,Mirai,"threatfox,elf,Mirai,Torii",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,fe7caa3e23e87c20233624297947e25a2d031c1b903a5b84571d651a5e7e3a56,threatfox,Rozena,"threatfox,exe,Loader,rozena",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_sha256,ff137c4b6fb411ae80e9dc81544cf5e1c2dafe9598933fded9f86fe1f2bad98a,threatfox,VShell,"threatfox,exe,HongKong,pe,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,101.32.190.56,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,102.220.91.5,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,104.233.207.12,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,104.248.201.6,threatfox,Drifter,"threatfox,Android,botnet,DDoS,dongfeng,drifter",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,104.252.19.12,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,111.90.147.119,threatfox,DCRat,"threatfox,dcrat",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,118.107.46.191,threatfox,Unknown malware,"threatfox,AOF,CyberStrikeAI,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,119.91.208.61,threatfox,VShell,"threatfox,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,120.25.200.179,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,120.48.146.26,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,128.1.49.212,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,13.140.40.208,threatfox,OtterCandy,"threatfox,ContagiousInterview,DPRK,etherhiding,OtterCandy,Polygon",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,13.140.40.214,threatfox,OtterCandy,"threatfox,ContagiousInterview,DPRK,etherhiding,OtterCandy,Polygon",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,13.140.43.225,threatfox,OtterCandy,"threatfox,ContagiousInterview,DPRK,etherhiding,OtterCandy,Polygon",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,13.140.43.237,threatfox,OtterCandy,"threatfox,ContagiousInterview,DPRK,etherhiding,OtterCandy,Polygon",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,130.94.20.198,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,134.122.45.127,threatfox,Aisuru,"threatfox,airashi,AISURU,botnet,DDoS,Mirai",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,134.175.194.17,threatfox,VShell,"threatfox,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,134.209.232.162,threatfox,Aisuru,"threatfox,airashi,AISURU,botnet,DDoS,Mirai",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,134.209.89.231,threatfox,Drifter,"threatfox,Android,botnet,DDoS,dongfeng,drifter",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,139.59.215.142,threatfox,Aisuru,"threatfox,airashi,AISURU,botnet,DDoS,Mirai",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,139.59.56.194,threatfox,Aisuru,"threatfox,airashi,AISURU,botnet,DDoS,Mirai",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,139.59.93.70,threatfox,Aisuru,"threatfox,airashi,AISURU,botnet,DDoS,Mirai",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,142.93.133.15,threatfox,Aisuru,"threatfox,airashi,AISURU,botnet,DDoS,Mirai",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,145.220.226.165,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,147.182.155.36,threatfox,Aisuru,"threatfox,airashi,AISURU,botnet,DDoS,Mirai",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,147.189.128.98,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,151.247.8.142,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,157.245.108.196,threatfox,Aisuru,"threatfox,airashi,AISURU,botnet,DDoS,Mirai",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,157.245.51.123,threatfox,Aisuru,"threatfox,airashi,AISURU,botnet,DDoS,Mirai",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,159.89.197.210,threatfox,Aisuru,"threatfox,airashi,AISURU,botnet,DDoS,Mirai",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,159.89.199.72,threatfox,Aisuru,"threatfox,airashi,AISURU,botnet,DDoS,Mirai",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,164.92.136.249,threatfox,Aisuru,"threatfox,airashi,AISURU,botnet,DDoS,Mirai",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,165.140.86.57,threatfox,OtterCandy,"threatfox,ContagiousInterview,DPRK,etherhiding,OtterCandy,Polygon",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,165.154.241.119,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,165.22.227.139,threatfox,Aisuru,"threatfox,airashi,AISURU,botnet,DDoS,Mirai",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,166.88.134.240,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,173.211.70.64,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,178.128.172.58,threatfox,Drifter,"threatfox,drifter,honeypot",2026-12-05 04:01:04,2026-12-05 16:51:32,85
+ip,178.128.228.34,threatfox,Aisuru,"threatfox,airashi,AISURU,botnet,DDoS,Mirai",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,178.62.115.166,threatfox,Aisuru,"threatfox,airashi,AISURU,botnet,DDoS,Mirai",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,178.62.45.65,threatfox,Aisuru,"threatfox,airashi,AISURU,botnet,DDoS,Mirai",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,186.69.158.62,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,189.105.117.200,threatfox,Unknown malware,"threatfox,AOF,CyberStrikeAI,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,189.105.117.77,threatfox,Unknown malware,"threatfox,AOF,CyberStrikeAI,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,191.124.244.251,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,192.121.171.49,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,193.178.159.135,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,198.105.127.210,threatfox,Unknown malware,"threatfox,ContagiousInterview,DEVPOPPER,DPRK,polinrider",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,20.57.255.78,threatfox,Unknown malware,"threatfox,AOF,offensive-agency,RedAmon",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,201.79.117.62,threatfox,Aisuru,"threatfox,airashi,AISURU,botnet,DDoS,Mirai",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,201.79.14.2,threatfox,Aisuru,"threatfox,airashi,AISURU,botnet,DDoS,Mirai",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,202.61.140.53,threatfox,Unknown malware,"threatfox,AOF,CyberStrikeAI,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,206.119.118.2,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,206.189.103.250,threatfox,Drifter,"threatfox,Android,botnet,DDoS,dongfeng,drifter",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,206.189.106.9,threatfox,Aisuru,"threatfox,airashi,AISURU,botnet,DDoS,Mirai",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,206.238.123.102,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,212.108.83.157,threatfox,Unknown malware,"threatfox,AOF,hermes-agent,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,23.132.164.49,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,23.231.55.162,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,23.27.202.27,threatfox,Unknown malware,"threatfox,ContagiousInterview,DEVPOPPER,DPRK,polinrider",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,27.124.53.99,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,27.50.54.237,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,38.76.180.49,threatfox,Unknown malware,"threatfox,AOF,hermes-agent,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,43.162.97.4,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,43.226.17.52,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,45.139.104.154,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,45.32.144.170,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,45.59.163.43,threatfox,OtterCandy,"threatfox,ContagiousInterview,DPRK,etherhiding,OtterCandy,Polygon",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,46.101.95.70,threatfox,Drifter,"threatfox,Android,botnet,DDoS,dongfeng,drifter",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,47.113.228.162,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,51.158.252.137,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,54.255.198.248,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,60.205.127.57,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,64.227.168.82,threatfox,Aisuru,"threatfox,airashi,AISURU,botnet,DDoS,Mirai",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,66.235.168.14,threatfox,OtterCandy,"threatfox,ContagiousInterview,DPRK,etherhiding,OtterCandy,Polygon",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,66.235.168.152,threatfox,OtterCandy,"threatfox,ContagiousInterview,DPRK,etherhiding,OtterCandy,Polygon",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,8.129.234.181,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,82.157.81.166,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,82.22.62.147,threatfox,Bashlite,"threatfox,Gafgyt",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,83.147.39.28,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,85.137.246.211,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,91.210.146.204,threatfox,AdaptixC2,"threatfox,Adaptix",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+ip,92.5.178.47,threatfox,Unknown malware,"threatfox,AOF,ARTEX,offensive-agency",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://119.42.148.186/?h=119.42.148.186&p=80&t=tcp&a=m64&stage=true,threatfox,VShell,"threatfox,macho,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://119.42.148.186/?h=119.42.148.186&p=80&t=tcp&a=w64&stage=true,threatfox,VShell,"threatfox,Hong Kong,pe,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://119.42.148.186/?h=119.42.148.186&p=80&t=ws&a=d64&stage=true,threatfox,VShell,"threatfox,Hong Kong,macho,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://119.42.148.186/?h=119.42.148.186&p=80&t=ws&a=m64&stage=true,threatfox,VShell,"threatfox,Hong Kong,macho,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://119.42.148.186/?h=119.42.148.186&p=80&t=ws&a=w64&stage=true,threatfox,VShell,"threatfox,pe,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://119.42.148.187/?h=119.42.148.187&p=80&t=tcp&a=a32&stage=true,threatfox,VShell,"threatfox,elf,Hong Kong,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://119.42.148.189/?h=119.42.148.189&p=80&t=tcp&a=a32&stage=true,threatfox,VShell,"threatfox,elf,Hong Kong,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://119.42.148.189:2333/?h=119.42.148.189&p=2333&t=tcp&a=m64&stage=true,threatfox,VShell,"threatfox,macho,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://119.42.148.190/?h=119.42.148.190&p=80&t=tcp&a=a64&stage=true,threatfox,VShell,"threatfox,elf,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://119.42.148.190/?h=119.42.148.190&p=80&t=tcp&a=d64&stage=true,threatfox,VShell,"threatfox,macho,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://119.42.148.190/?h=119.42.148.190&p=80&t=tcp&a=m64&stage=true,threatfox,VShell,"threatfox,macho,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://119.42.148.190/?h=119.42.148.190&p=80&t=tcp&a=w32&stage=true,threatfox,VShell,"threatfox,pe,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://119.42.148.190/?h=119.42.148.190&p=80&t=ws&a=d64&stage=true,threatfox,VShell,"threatfox,macho,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://119.42.148.190/?h=119.42.148.190&p=80&t=ws&a=m64&stage=true,threatfox,VShell,"threatfox,macho,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://119.42.148.190/?h=119.42.148.190&p=80&t=ws&a=w32&stage=true,threatfox,VShell,"threatfox,Hong Kong,pe,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://119.42.148.190/?h=119.42.148.190&p=80&t=ws&a=w64&stage=true,threatfox,VShell,"threatfox,pe,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://119.42.148.190:8081/?h=119.42.148.190&p=8081&t=ws&a=l32&stage=true,threatfox,VShell,"threatfox,elf,Hong Kong,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=tcp&a=a32&stage=true,threatfox,VShell,"threatfox,China,elf,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=tcp&a=a64&stage=true,threatfox,VShell,"threatfox,China,elf,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=tcp&a=d64&stage=true,threatfox,VShell,"threatfox,China,macho,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=tcp&a=l32&stage=true,threatfox,VShell,"threatfox,China,elf,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=tcp&a=l64&stage=true,threatfox,VShell,"threatfox,China,elf,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=tcp&a=m64&stage=true,threatfox,VShell,"threatfox,China,macho,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=tcp&a=w32&stage=true,threatfox,VShell,"threatfox,China,pe,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=tcp&a=w64&stage=true,threatfox,VShell,"threatfox,pe,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=ws&a=a32&stage=true,threatfox,VShell,"threatfox,elf,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=ws&a=a64&stage=true,threatfox,VShell,"threatfox,elf,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=ws&a=d64&stage=true,threatfox,VShell,"threatfox,macho,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=ws&a=l32&stage=true,threatfox,VShell,"threatfox,China,elf,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=ws&a=l64&stage=true,threatfox,VShell,"threatfox,elf,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=ws&a=m64&stage=true,threatfox,VShell,"threatfox,macho,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=ws&a=w32&stage=true,threatfox,VShell,"threatfox,pe,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://119.91.208.61:8888/?h=119.91.208.61&p=8888&t=ws&a=w64&stage=true,threatfox,VShell,"threatfox,pe,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=tcp&a=a32&stage=true,threatfox,VShell,"threatfox,China,elf,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=tcp&a=a64&stage=true,threatfox,VShell,"threatfox,China,elf,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=tcp&a=d64&stage=true,threatfox,VShell,"threatfox,China,macho,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=tcp&a=l32&stage=true,threatfox,VShell,"threatfox,China,elf,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=tcp&a=l64&stage=true,threatfox,VShell,"threatfox,China,elf,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=tcp&a=m64&stage=true,threatfox,VShell,"threatfox,China,macho,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=tcp&a=w32&stage=true,threatfox,VShell,"threatfox,China,pe,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=tcp&a=w64&stage=true,threatfox,VShell,"threatfox,China,pe,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=ws&a=a32&stage=true,threatfox,VShell,"threatfox,elf,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=ws&a=a64&stage=true,threatfox,VShell,"threatfox,China,elf,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=ws&a=d64&stage=true,threatfox,VShell,"threatfox,China,macho,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=ws&a=l32&stage=true,threatfox,VShell,"threatfox,China,elf,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=ws&a=l64&stage=true,threatfox,VShell,"threatfox,China,elf,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=ws&a=m64&stage=true,threatfox,VShell,"threatfox,macho,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=ws&a=w32&stage=true,threatfox,VShell,"threatfox,China,pe,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://134.175.194.17:5432/?h=134.175.194.17&p=5432&t=ws&a=w64&stage=true,threatfox,VShell,"threatfox,China,pe,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://154.94.232.212:9999/l1_bililive_libcef_Dll1.dll,threatfox,Cobalt Strike,"threatfox,Cobalt Strike,pe",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://154.94.232.212:9999/l1_winobj_version_version.dll,threatfox,VShell,"threatfox,pe,US,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://154.94.232.212:9999/l1_winobj_version_winobj64.exe,threatfox,VShell,"threatfox,pe,US,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://154.94.232.212:9999/l1v4_Dll1.dll,threatfox,Cobalt Strike,"threatfox,Cobalt Strike,pe,US",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://154.94.232.212:9999/l1v4_crypt32.dll,threatfox,VShell,"threatfox,pe,US,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://154.94.232.212:9999/l1v4_dwmapi.dll,threatfox,VShell,"threatfox,pe,US,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://154.94.232.212:9999/probe_docker.exe,threatfox,VShell,"threatfox,pe,US,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://154.94.232.212:9999/s46_stager.ps1,threatfox,VShell,"threatfox,script,US,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://154.94.232.212:9999/vshell_agent_x64.exe,threatfox,VShell,"threatfox,pe,US,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://175.167.166.251:51670/i,threatfox,Mirai,"threatfox,elf,IoT",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://182.16.98.82/?h=182.16.98.82&p=80&t=tcp&a=a32&stage=true,threatfox,VShell,"threatfox,elf,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://182.16.98.82/?h=182.16.98.82&p=80&t=tcp&a=l32&stage=true,threatfox,SNOWLIGHT,"threatfox,elf,Hong Kong,SNOWLIGHT",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://182.16.98.85/?h=182.16.98.85&p=80&t=tcp&a=l32&stage=true,threatfox,SNOWLIGHT,"threatfox,elf,Hong Kong,SNOWLIGHT",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://182.16.98.85/?h=182.16.98.85&p=80&t=tcp&a=l64&stage=true,threatfox,SNOWLIGHT,"threatfox,elf,SNOWLIGHT",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://182.16.98.85/?h=182.16.98.85&p=80&t=tcp&a=m64&stage=true,threatfox,VShell,"threatfox,macho,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://182.16.98.85:21/?h=182.16.98.85&p=21&t=ws&a=m64&stage=true,threatfox,VShell,"threatfox,Hong Kong,macho,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://182.16.98.88/?h=182.16.98.88&p=80&t=ws&a=a32&stage=true,threatfox,VShell,"threatfox,elf,Hong Kong,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://182.16.98.89/?h=182.16.98.89&p=80&t=ws&a=l32&stage=true,threatfox,SNOWLIGHT,"threatfox,elf,SNOWLIGHT",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://182.16.98.89/?h=182.16.98.89&p=80&t=ws&a=l64&stage=true,threatfox,SNOWLIGHT,"threatfox,elf,SNOWLIGHT",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://182.16.98.90/?h=182.16.98.90&p=80&t=ws&a=l64&stage=true,threatfox,SNOWLIGHT,"threatfox,elf,Hong Kong,SNOWLIGHT",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://182.16.98.91/?h=182.16.98.91&p=80&t=tcp&a=a32&stage=true,threatfox,VShell,"threatfox,elf,Hong Kong,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://182.16.98.91/?h=182.16.98.91&p=80&t=tcp&a=m64&stage=true,threatfox,VShell,"threatfox,Hong Kong,macho,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://182.16.98.92/?h=182.16.98.92&p=80&t=tcp&a=a64&stage=true,threatfox,VShell,"threatfox,elf,Hong Kong,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://182.16.98.93/?h=182.16.98.93&p=80&t=tcp&a=a32&stage=true,threatfox,VShell,"threatfox,elf,Hong Kong,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://182.16.98.93/?h=182.16.98.93&p=80&t=tcp&a=m64&stage=true,threatfox,VShell,"threatfox,macho,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://182.16.98.93/?h=182.16.98.93&p=80&t=ws&a=l64&stage=true,threatfox,SNOWLIGHT,"threatfox,elf,SNOWLIGHT",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://182.16.98.94/?h=182.16.98.94&p=80&t=ws&a=d64&stage=true,threatfox,VShell,"threatfox,macho,Vshell",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://223.123.34.201:45773/Mozi.a,threatfox,Mozi,"threatfox,botnet,http,IoT,linux,Mozi",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://82.22.62.147:8080/bot.arc_gnu_2017.09_prebuilt_uclibc_le_arc700_linux_install,threatfox,Mirai,"threatfox,elf,Mirai,SA",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://82.22.62.147:8080/bot.armv4l,threatfox,Mirai,"threatfox,elf,Mirai,SA",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://82.22.62.147:8080/bot.armv5l,threatfox,Mirai,"threatfox,elf,Mirai,SA",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://82.22.62.147:8080/bot.i486,threatfox,Mirai,"threatfox,elf,Mirai,SA",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://82.22.62.147:8080/bot.i586,threatfox,Mirai,"threatfox,elf,Mirai,SA",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://82.22.62.147:8080/bot.mipsel,threatfox,Mirai,"threatfox,elf,Mirai,SA",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://82.22.62.147:8080/bot.powerpc,threatfox,Mirai,"threatfox,elf,Mirai,SA",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://92.205.104.245:8080/$BOT,threatfox,Unknown malware,"threatfox,honeypot",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,http://92.205.104.245:8080/cats.sh,threatfox,Unknown malware,"threatfox,honeypot",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,https://camelliabroch.net/token/beta-json.js,threatfox,SmartApeSG,"threatfox,SmartApeSG",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,https://chromitedun.info/token/beta-json.js,threatfox,SmartApeSG,"threatfox,SmartApeSG",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,https://github.com/SCUMBAG0LEE/E-Commerce-Marketplace/releases/download/3.0.7/E-Commerce-Marketplace-3.0.7.zip,threatfox,SmartLoader,"threatfox,SmartLoader,zipexec",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,https://kkhf7a.s.gy/b5b0cb4cae71351b,threatfox,OtterCandy,"threatfox,ContagiousInterview,DPRK,etherhiding,OtterCandy,Polygon",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,https://morelstorage.com/,threatfox,WARDENStealer,threatfox,2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,https://rest-world.rest/,threatfox,WARDENStealer,threatfox,2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,https://tools.bombay.st/3CkWAFCFpXmAiQoe1POX.png,threatfox,IClickFix,"threatfox,ClickFix",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+url,https://ttctsslre20.cc/assets/vendor.min.js,threatfox,IClickFix,"threatfox,ClickFix,etherhiding",2026-12-05 04:01:04,2026-12-05 06:18:46,85
+hash_md5,03ee56ba3af27aeb54712ced06f77b5c,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,042100395830b4382bfa0e98425e8896,malwarebazaar,macho,"Hong Kong,macho",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,05395fed4b9e0edcc4cc935d8c308346,malwarebazaar,zip,"github,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,08d5acdb04970d1f870b710eb5795c0d,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,0c37c8df9175d2980c527ae0a7c5eea4,malwarebazaar,VShell,"exe,Hong Kong,pe,VShell",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,0db3b7426d75cdcc62ff2062d478a59a,malwarebazaar,macho,"Hong Kong,macho",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,105a4ceb93b5e2053f5526cc743bfebe,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,1366aa73ede860bda04337876e087eaf,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,143e9dc3231dc2da0d22cb646d139b70,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,157c8c393d347de412946a6db6de7aaf,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,204fbbbf0cc0fcccca9ff06c3621d79a,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,24d11f8c645e31038eed439205c15aa4,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,263a8e56e64aa7198d1f9a6fedbcfda2,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,27ff3d826b6eaa34f74fea021d3c2c7a,malwarebazaar,macho,"Hong Kong,macho,VShell",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,2ee7be6eee5c7b196d2c31a4856049eb,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,2f134854cbba3653e3f660edb6b751f0,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,2fc92f33a31cc6261102eca1b9f5ad1d,malwarebazaar,macho,"macho,Malaysia,VShell",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,3498e46d45638aac2409e96c35ed4223,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,374914c2e6a8ff20d733f50813dc7bb3,malwarebazaar,zip,"github,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,4033041b16d986fcdd654d98a8adce83,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,49102571aee611c0b95f83338253b311,malwarebazaar,macho,"Hong Kong,macho",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,4b54d0c9b707b68e339f2777947b2891,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,4cc4ec2880d4546eda9021b9ba4e9c23,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,514fd9c57a2af44c96f0f490170a5681,malwarebazaar,macho,"Hong Kong,macho",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,53726b8dad437dba451ac02c4f692c64,malwarebazaar,macho,"Hong Kong,macho,VShell",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,54290e8a85ed790b7d618d1ee5006fc0,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,5b818bef4a1ed4470867c54a8805f772,malwarebazaar,macho,"Hong Kong,macho,VShell",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,6565d532fd7540763715c76895094268,malwarebazaar,macho,"Hong Kong,macho",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,668efd4349957d9eff32f354a06f4ccd,malwarebazaar,macho,"Hong Kong,macho",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,6c5ff6f7ab8dd0bf40a72b8731b4c8b2,malwarebazaar,Prometei,"elf,Prometei",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,709dfdc60936d9c058a866d71ac06dc7,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,745b34f3bbf2dc05b5ec7e961ba44d6d,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,74d1bbc214b4714ef857e2c708afddaa,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,766b0cec7d3b4bce551560dd7545a3e2,malwarebazaar,macho,"Hong Kong,macho",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,77897b3e639929ef591fc38f75413825,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,77dc67493ce73c0ac7e98b070352681e,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,8440541b97cf7577e02f601949b2cc3b,malwarebazaar,macho,"Hong Kong,macho",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,88eb3dd3ab2187a27fc22842de8252f6,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,8921f6be6299e86cc182982521d7403d,malwarebazaar,macho,"China,macho",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,930f84287e347e37eeb799a1939c3d13,malwarebazaar,zip,"github,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,9440631e56b4565dd7d13da16a30e9f4,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,9c907c38a806d49df9fc9d50ae8aad74,malwarebazaar,exe,"exe,rozena",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,9ce04106f2c020588039fcc6a961adcb,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,a41452460e064dfc441649fd5b684f12,malwarebazaar,js,"clickfix,js,obfuscated",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,a5f69aef06976727cbb2876f1e19f9cc,malwarebazaar,macho,"Hong Kong,macho",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,a604c7deb3de824029a86825c4104860,malwarebazaar,macho,"macho,Malaysia,VShell",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,a651ea172d56dc60ce554d763c32aa6d,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,a6b70ae21d8f9f755ec5a41011b00f9b,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,a81bfe6d146dd3a0156234cf3a6c338a,malwarebazaar,macho,"Hong Kong,macho,VShell",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,aac415411795e019af6c4177881a34f8,malwarebazaar,exe,exe,2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,aec93de094f9ac616c442df58aeecf62,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,af23f586e24c968b856dab99c4883d8b,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,b189c59231bcd9c2f01035c58f42ffb0,malwarebazaar,macho,"Hong Kong,macho",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,b1f52cbec5318764a9c0ee7cce7af64f,malwarebazaar,zip,"github,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,b7fd11daf2aa9bce29e9e144a49d1662,malwarebazaar,macho,"China,macho",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,b9b56eb3278bf5e17c6224a7a878e585,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,bad0aac05c083e1e6374dbfb5f62acab,malwarebazaar,macho,"Hong Kong,macho",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,bd585ddcbf238e3c92b79d59f5fcc92c,malwarebazaar,exe,"exe,rozena",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,c948f5c0f2b05a6c4b146561ae1c36a3,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,cbcca20acae9f2de3a5d07f8ec1db268,malwarebazaar,macho,"Hong Kong,macho",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,d31c9f04093f3464730b0a43ce8c6e4d,malwarebazaar,exe,"exe,rozena",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,d9cd3609c03dca35ff693aea922dc65a,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,db36da58cc5863856f17b87d443bc1d3,malwarebazaar,zip,"github,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,de9d690b7a72dc72f66337650b800b60,malwarebazaar,macho,"Hong Kong,macho",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,e08f58a6ab5a168f6142d3144b0e11e0,malwarebazaar,macho,"macho,Malaysia,VShell",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,e0ead7d2bc8a270c9483d81b40808910,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,e283f4fde56897fccd7478c9f3599c90,malwarebazaar,macho,"Hong Kong,macho",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,e463eec246d2b8eaacdfb33094ed9fb1,malwarebazaar,macho,"Hong Kong,macho",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,e88755c9c7c3f755993e1ac3e58ca1a7,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,eecc375dc0dd45a02560d4a44dfd9070,malwarebazaar,macho,"Hong Kong,macho",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,f0edd863a16d6f57a5c99929d2c250f8,malwarebazaar,macho,"macho,Malaysia,VShell",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,f41f7c85b3ebfa9ac5d3cb363379b600,malwarebazaar,macho,"macho,Malaysia,VShell",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,fa688403d637490af3ee1d6eff02d67a,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,00efd9998302a4247c45d8637e75b902aea4e655f1e4dc6ede32480ac596c45f,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,01d8aede6baf1269eb134696df63ce2aabf339f26a67e11a42cee747a314aae3,malwarebazaar,zip,"github,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,037b0aac4c63f368692492b6a33a3e2498e5acf22015190d3ee2e25cbb69c824,malwarebazaar,macho,"Hong Kong,macho,VShell",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,055ee4ce4c9dd3971ccd16d114f3b6408193a3a9634a8e8e1cd37ca0f65899a5,malwarebazaar,exe,"exe,rozena",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,0759dc50bf1143908a186d609bf055e7d3fdd8745d99bc191d67233ac078632a,malwarebazaar,macho,"Hong Kong,macho",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,0e4468f06027ab23bff870efd0479ecd8ce4fe79f96ceb5668c12e14f9d9b7bc,malwarebazaar,exe,"exe,rozena",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,0eda92d3b3a2c52441a269b11093f3ec3a57c8c91ae25f74a3f2556270c6ed2a,malwarebazaar,macho,"Hong Kong,macho",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,1035616ab634b909c4dd4e1862504ddaab3766a3bb2e21f8e947e4140253e291,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,130b2f2f3125a2d7742eeceda49d073ccb279c8cfb0b83718afbb001cd991abb,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,1e22d4e3c339e4c2c5fda5d07da9f4962f1ce9ab05572b8901e30afa6cb6e738,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,1ecbe6a03bb691c3eb3221d5644ef9408140a266ec7ff93a8763445fad82a6b5,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,1fab0eb15b7d267868e1b8a862e1e6872032eed28f64af7a6daef97e699d50b3,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,21a0ef110ff239ae72c1c733896de467ab3e54d6fc5861f798c8ab5ef71f644c,malwarebazaar,zip,"github,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,275ff0cb7a48b466e26db3e8f64b0e66bee5fa917275dcece9f7ec75c0181867,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,37587be930a38052412398a3aca8d121e9aa7475de517c4150eef9f650790c0d,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,375c7697b7e25b81b08e3210823356f9905c12a90892c0e60977f368c6a77130,malwarebazaar,macho,"Hong Kong,macho",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,3efc7a319fd730136fbadfccd8b7ccdfcaa528023dbd8e305b08c83628478028,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,464658e879f0580f9b54d9c07c50fb983bff5a5a5756d7ba068a3156fa73eba0,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,4692afe4f1294da02db608d93198b467f0f0eb75977c2430c5f171b8695444c3,malwarebazaar,macho,"macho,Malaysia,VShell",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,4803f0115e7e05cebfba9d650ae122b98801c2a2611c504c0bd4a39d398ec036,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,4a0d811e11d5c163a2dbd115f655a9b02154ada94ad5d683c93f94fb7b5d8dc4,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,4cbf012bd5da62c045101ea15988aeaec5c2e054e93ec7fd56a9aa36e817cee1,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,4eb4836d17e5cb1d4f91bb5ec592da2005d801958f4411655c163fb0f82815ff,malwarebazaar,macho,"Hong Kong,macho",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,5343e084d8ed9639df686dfe15ff48de885ce83b30345c1052dd9fa8be923a8d,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,56ea2c2ce016cfde7446a30ace315af91cabb0191d66bc16ca8e2f85f36b251c,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,582055a7ed7164159eaad717e3e05227620086a86e4c2ec6ab8c6c692577d9d3,malwarebazaar,macho,"Hong Kong,macho",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,5f86921691188c714f21ff36cbf5febd34102241d0251f46858c2c2a44321fb8,malwarebazaar,macho,"Hong Kong,macho",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,6126261eb11287234b181d1e55569043a5bdffe55ae246b8de5550e39da2b7f0,malwarebazaar,zip,"github,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,62c3d88fe77c681c106ccec71926d260c6b00e265842eb3d3b0cfe1cbbe3ae3f,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,65067c6aeec5a432e17ec1ae2454db53b06506d930aaa13be777551733304b1c,malwarebazaar,macho,"macho,Malaysia,VShell",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,704c534c698122c1d6563c8278fc4ef356d9b75c744eb756bfaa3a3f1ca9fc60,malwarebazaar,macho,"Hong Kong,macho",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,7ca625e0e09566d1ddba9e448a246953d4cc1606ed8df83402fbb801dc67fbc3,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,7df828eae97aa20368420d09d804f856f0a7e60619825ea1403312bab3cd5121,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,81ba4ba4a886d50d1d0a2d5266aaf093725c4698417e464081ecb150ae3511bd,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,85a0f8d5868ca6592f582ea6df3217507e83791e138809d1c15a2e0131dd42bd,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,89554a60f041d76ffcd26161e4130ee9502e7999ec285b4646dc3b87287e33f3,malwarebazaar,macho,"China,macho",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,8a8ed1bc1d7a3f814b76ee4334d0f97e31d8d4216ec375ba675537f5ea360163,malwarebazaar,exe,exe,2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,8ac63da4eebf8f454ec095aa3eadd8ea7559c1fcaaa6aca6ef7af2edb6a22696,malwarebazaar,VShell,"exe,Hong Kong,pe,VShell",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,8de8568094f3da756ff554c451c28cb834f18892b2aec3700b0e184b1bf7293f,malwarebazaar,macho,"Hong Kong,macho",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,8fe93f28c056b4b0316b5e5758c8abac1ec4c5d53f88847eed6e2c7d075113b1,malwarebazaar,macho,"macho,Malaysia,VShell",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,911646b7be14f3e52f85e6886f0e62e5a551c034cf13bf950f159fa3455aedaa,malwarebazaar,macho,"Hong Kong,macho",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,916c3f1220bb16a75b14115bbd742a4f5a2b21dd8e707306496a1ac5b14c7d76,malwarebazaar,macho,"Hong Kong,macho",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,91afe7e7fabfce7fb777b0fa05a9453ff8d49415e228d94902fffe65121fd654,malwarebazaar,macho,"Hong Kong,macho",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,93da4bf5dc552e8fd9e2beb155f4a0d3a86be7731321fece66861598e4fe8c12,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,96365f74f9e08179d93260f7ba9bcaf1fe1c34e1d8ae43de04a32268c03fc729,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,9bfde8b4bf661a35db7708fbfd3f53b09875329c1ec697dfceee752787bbc02c,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,9cc471c0d56788769b7163ffed235bfba39b39e180c82db1f088de4605f1d7b9,malwarebazaar,macho,"China,macho",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,abcb46ae6f3b4df6503a92d274753817b0c9cd349bb4c907e16972e82048545a,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,ac2d0a7d943f7deef8d8a9ad3fc12c8f41f8af1feae5da25f8e32c069c7027af,malwarebazaar,zip,"github,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,aea48c5296757b8537738661714c81a61b6a275fe24dc37277a94718d868b5a8,malwarebazaar,macho,"Hong Kong,macho,VShell",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,b032204cdd21f05e52be120be59bd0dc012ea0d7a0e53a022b22c5b36c01354d,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,b033f5d19ad740a7a29795071ebd034b79ed9367e84fcd33db6dcc07892204d7,malwarebazaar,macho,"Hong Kong,macho",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,b4c281c1a68e6c5fd2ee88327b00c88c7e2d51103d350da93ad2d301138a2999,malwarebazaar,exe,"exe,rozena",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,ba44ca2e7aaacbda5ed0f0e916fc3010cc0815b152ecd5d8a0bdccc7124af067,malwarebazaar,js,"clickfix,js,obfuscated",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,bd5d1015b78bc1d45a81492815a97add47980ffc2d78a0dd73e73db387a1ce1b,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,c0ba1d1534b3cf844147854e245cf529a2a3471f9194d8cef82de9aed340b789,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,c400aea80b54815fa50a3a3246c592f0a9ae3e2bc47a4c967050d79c83b5e65f,malwarebazaar,Prometei,"elf,Prometei",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,c658fb1fd06ffa473ccffb7eb9f295d22b23122e988efba062afb7d6c34e2284,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,cab124d3d84401d26a029afe5957fd5f0a2aca60e3e6b09f384624dd92313f7c,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,d0a8950f93b4e5045410737191c72b60170b16964091e767cfe478457a5e040b,malwarebazaar,macho,"macho,Malaysia,VShell",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,d9e05214d97bbe4e008b70035a5207c8abf85c1c5dbaf2a0ef7146f1ec3792ba,malwarebazaar,macho,"Hong Kong,macho",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,db257b05033a7e592e83e42d46871ba5797ca64ce4ecda1430df23a0236b4909,malwarebazaar,macho,"macho,Malaysia,VShell",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,e2f00ac39361f73d13e73c4230d2bc8e089514d244b398a48f44ed65d290f4a5,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,e980763d9dd0cf5816168af838b6bc023b7f2782392b5197b76caad9ac440ce9,malwarebazaar,macho,"Hong Kong,macho,VShell",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,edfc4d14488819a84d07ff8820542368c54005410908e2619a7871f4b84dd35f,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,f1603d4a34ce7da6e007bd342786bdf2173ac8867f1136d8aa7361305380bc89,malwarebazaar,zip,"github,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,f28796fb07dee06ad9265d581398156788e259b070c9849ee39d84b2cf82e2c2,malwarebazaar,macho,"Hong Kong,macho",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,f3d895f03b3977c8db7a4b012511417f6bd8864506b2b78da4d2d5785388b063,malwarebazaar,macho,"Hong Kong,macho",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,f653add8eb0bd54ab2ea6d77f36bc48bbaa4f8ed0f7059f061f21766e47d58e3,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,f6b0df59b9913420959bd914bb0c00856c59f26c9e98ada7df76d729afff8382,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,f8b77cd3798533b8cbea2df074f7d6b538950903f63a1b0f06cd8f27bfc6505e,malwarebazaar,macho,"Hong Kong,macho",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_sha256,fc96454cd57913be5f63575965b3007cfbbdcd21b7b2c54764b8ae36d61bcabc,malwarebazaar,zip,"github,SmartLoader,US,zip,zipexec",2026-12-05 04:00:13,2026-12-05 06:18:46,85
+hash_md5,00a31d48efb3a153f6a1c37988a64717,malwarebazaar,Mirai,"elf,honeypot,Mirai,x86",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_md5,01c246f220efd908efe3361b544476f1,malwarebazaar,elf,elf,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_md5,0c40437014db1903f333daa77159ae0d,malwarebazaar,elf,elf,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_md5,14cdd5cade625907ea927f9fcd8e5e59,malwarebazaar,exe,"exe,signed",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_md5,45108271e0f187187adb241551418366,malwarebazaar,macho,"China,macho",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_md5,46919b4aa64fc4165655c83b11846228,malwarebazaar,elf,elf,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_md5,4f90fbfc870a9b0b1df66adb44b79779,malwarebazaar,macho,"Hong Kong,macho",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_md5,5284f088e53a915f9fcc0d59b92925b5,malwarebazaar,macho,"China,macho",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_md5,5a31bf8985fc78727c9069e8a39383f8,malwarebazaar,elf,elf,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_md5,6e51921bbd427b42d460b07d62905a4e,malwarebazaar,elf,elf,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_md5,6e74598169cdcabf10ec5e11a5b41c16,malwarebazaar,elf,elf,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_md5,71bf4a13da9c65dabb8a935588e3e07d,malwarebazaar,macho,"China,macho",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_md5,7274e1ad786e98393adfd657833dab85,malwarebazaar,elf,elf,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_md5,78bb7e516e0ce83cbeaec2714d066f60,malwarebazaar,Mirai,"elf,Mirai,Torii",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_md5,859c9fb7ae947e2ba9f306a8e759499f,malwarebazaar,Mirai,"elf,Mirai",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_md5,a033bf458fa5184ddeb89b40870513e2,malwarebazaar,elf,elf,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_md5,a8c80a3e35e9b16a3fff78e07dcffabc,malwarebazaar,elf,elf,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_md5,ae31bb81c04f5c64e96ee0a531e020f6,malwarebazaar,macho,"China,macho",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_md5,af37a4bb15b6ef5889d581ac2a1dcc43,malwarebazaar,Mirai,"elf,Mirai",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_md5,bc1e12d6024583844e50c1fede2c91bd,malwarebazaar,VShell,"exe,Hong Kong,pe,VShell",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_md5,c92c4b17e58fdb25405059a38acdf2c9,malwarebazaar,elf,elf,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_md5,e8dfeb202703669029f1abbe7ba32cbf,malwarebazaar,macho,"China,macho",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_md5,ed235c3ffafc40464c6813b3dbf78dd6,malwarebazaar,macho,"Hong Kong,macho",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_md5,f161fa5ced7bc8922dbf827c5b9fbfeb,malwarebazaar,elf,elf,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_md5,f41aa0aea255c4cf118fbe2eb050a25d,malwarebazaar,macho,"China,macho",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_md5,f575abf4717922f445ee799201ee29c5,malwarebazaar,elf,elf,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_md5,fbf679b21a364a045c257075033f43b7,malwarebazaar,Mirai,"elf,Mirai",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_sha256,04f9d74f0c755619389a363cbb36f29508fc87abf0a9f09baee7ede67edd7be8,malwarebazaar,elf,elf,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_sha256,0615801c335477bb994196039bca1b9fe0d092a0b3a231dd3b5e3b0142e7cfac,malwarebazaar,elf,elf,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_sha256,084d846a5f6c4871a012870513e8de028c1dc076f9b9d83b35ce2ef86acdd387,malwarebazaar,elf,elf,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_sha256,089bfde0c0eef2d5be6e98400987c3e83f7fb5abe689ac31aee9cab5dacd7a50,malwarebazaar,elf,elf,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_sha256,145fa24d6d783c846bdf6a33315b0af14a930847f72e9cef8c30d35bf7e9b538,malwarebazaar,elf,elf,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_sha256,20b65972e74d8f723ed7de183faf48b18367ebf21fcc0f5fa9d2ebf72f980293,malwarebazaar,elf,elf,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_sha256,2261706fb621f21b6b098260830c1f223d49bf5aa705508702b8dcc728dc6756,malwarebazaar,elf,elf,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_sha256,25f1f5e73f58238c0e1be8e639e583371fa750e3eca9eb50e19554977c8c7c56,malwarebazaar,elf,elf,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_sha256,2654b27c1dcafcf9b0e66697781a69a22c24d8003e1df000887f1f78d9e29c79,malwarebazaar,macho,"China,macho",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_sha256,2cbd551bf25f4d7d3a470e8580c7a2298fa54c366893fad7c14d421206e9993c,malwarebazaar,elf,elf,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_sha256,30a0bbfd784aef9fd21ea6b3c731fd652b1e2af00b159f4036de375118f039e9,malwarebazaar,Mirai,"elf,Mirai,Torii",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_sha256,31651d593033ced1678cfe4cdef52b6a4db88c07d0fb33e67b3226d2479a5e3f,malwarebazaar,Mirai,"elf,Mirai",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_sha256,3435620d583a0e290d9d3080c75294d0d28de3d48351b6f8139f97de805cedf6,malwarebazaar,Mirai,"elf,Mirai",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_sha256,34bd32ed39f973fdad42e04f44bb71c8981d600385f62daf06b729c69c82ee4e,malwarebazaar,elf,elf,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_sha256,3bec7ec7185d653f49f6389bdc2d2e3a9ced308a3c7826ecc7450bcb4a6b2ac8,malwarebazaar,Mirai,"elf,Mirai",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_sha256,3e03777196706d6b0619abb760344439d9a29c10106f2941fb842990724c5d85,malwarebazaar,elf,elf,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_sha256,3f489c3e6cb3c03ca74cc15f3c34da4fd3b0cd8675074433eb6537b6c46f94e7,malwarebazaar,elf,elf,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_sha256,3f52b7cfe3df1cc52620c0f6f171e9777c19be41917312cd6b0f9623a531e3f7,malwarebazaar,macho,"China,macho",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_sha256,3fd4b7d627ce25f88b684bad5524f2692d7696ca6e1351ddd34168bb5e4e616a,malwarebazaar,exe,"exe,signed",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_sha256,4f8e63066b08a7dbcf6060744ff81e687c174dcd1d2168a43f7e9ba8fd57e604,malwarebazaar,macho,"China,macho",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_sha256,5423b8942efa57256b0928f1dc78f2071073c99499e4c9daa1e15f13be537a22,malwarebazaar,VShell,"exe,Hong Kong,pe,VShell",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_sha256,573adfc01d2e6f47db44037716a2e648bc94eb20bca09980182fa3bc2992ba02,malwarebazaar,macho,"Hong Kong,macho",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_sha256,7afd676c6bf19fb9af39f4c0b0c2047e3bdacbdc7611acb48bd84699b034c459,malwarebazaar,macho,"Hong Kong,macho,VShell",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_sha256,8373b2f40088221084f1951c868b02edd018c460f0ff79f466c2732ce5dc27aa,malwarebazaar,macho,"China,macho",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_sha256,9d6c9d9406d99052d3fba555af0b13480e982082ff60cf82eea1d85a27702f3d,malwarebazaar,Mirai,"elf,honeypot,Mirai,x86",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_sha256,d445a5963133f71b7126294492d80c77e85a60d4e4e1857054b35f6f8688bbb6,malwarebazaar,macho,"China,macho",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_sha256,d861e04730e23e09ba07053c8ed8ef347272a8e7954d9b56cec7d1b0caf3d71a,malwarebazaar,macho,"China,macho",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+hash_sha256,fdbb4ff67c0fcf1ef807f82f944bd7ed731c6d95d0f5764f79b5e5bfe6ed35ff,malwarebazaar,macho,"Hong Kong,macho",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+ip,105.184.114.199,urlhaus,malware_download,mirai,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+ip,112.247.88.33,urlhaus,malware_download,Mozi,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+ip,115.50.35.145,urlhaus,malware_download,mirai,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+ip,115.51.124.187,urlhaus,malware_download,"elf,Mozi",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+ip,116.90.122.2,urlhaus,malware_download,"elf,hajime,mirai",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+ip,123.14.125.78,urlhaus,malware_download,Mozi,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+ip,123.5.153.55,urlhaus,malware_download,"32-bit,elf,mips,Mozi",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+ip,175.148.154.160,urlhaus,malware_download,,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+ip,176.74.105.203,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+ip,182.116.112.18,urlhaus,malware_download,Mozi,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+ip,182.117.69.141,urlhaus,malware_download,Mozi,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+ip,182.120.36.167,urlhaus,malware_download,Mozi,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+ip,182.127.46.59,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+ip,183.7.149.115,urlhaus,malware_download,mirai,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+ip,190.109.240.45,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+ip,222.136.168.136,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 04:00:12,2026-12-05 16:51:32,85
+ip,222.140.235.117,urlhaus,malware_download,Mozi,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+ip,27.204.195.215,urlhaus,malware_download,Mozi,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+ip,27.215.139.50,urlhaus,malware_download,Mozi,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+ip,31.129.10.1,urlhaus,malware_download,mirai,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+ip,42.237.63.163,urlhaus,malware_download,Mozi,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+ip,42.239.168.149,urlhaus,malware_download,Mozi,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+ip,59.96.138.84,urlhaus,malware_download,Mozi,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+ip,61.54.51.106,urlhaus,malware_download,mirai,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+ip,79.53.178.246,urlhaus,malware_download,Mozi,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+ip,81.16.113.253,urlhaus,malware_download,"elf,hajime,mirai",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+ip,95.137.206.97,urlhaus,malware_download,Mozi,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://105.184.114.199:49513/.i,urlhaus,malware_download,mirai,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://105.184.114.199:49513/bin.sh,urlhaus,malware_download,mirai,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://105.184.114.199:49513/i,urlhaus,malware_download,mirai,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://109.236.44.241:56968/.i,urlhaus,malware_download,mirai,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://109.236.44.241:56968/i,urlhaus,malware_download,mirai,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://112.247.88.33:53454/.i,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://112.247.88.33:53454/bin.sh,urlhaus,malware_download,Mozi,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://112.247.88.33:53454/i,urlhaus,malware_download,"32-bit,elf,mips,Mozi",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://115.49.8.198:50635/.i,urlhaus,malware_download,mirai,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://115.49.8.198:50635/i,urlhaus,malware_download,mirai,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://115.50.35.145:42479/.i,urlhaus,malware_download,mirai,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://115.51.124.187:49334/i,urlhaus,malware_download,"elf,Mozi",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://116.90.122.2:36364/.i,urlhaus,malware_download,"elf,hajime,mirai",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://123.14.125.78:37983/i,urlhaus,malware_download,Mozi,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://123.5.153.55:39609/bin.sh,urlhaus,malware_download,"32-bit,elf,mips,Mozi",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://175.148.154.160:38685/bin.sh,urlhaus,malware_download,,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://175.148.154.160:38685/i,urlhaus,malware_download,,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://176.74.105.203:47470/.i,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://182.116.112.18:42531/.i,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://182.116.112.18:42531/bin.sh,urlhaus,malware_download,Mozi,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://182.116.112.18:42531/i,urlhaus,malware_download,Mozi,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://182.117.69.141:43195/.i,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://182.117.69.141:43195/i,urlhaus,malware_download,Mozi,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://182.120.36.167:59313/bin.sh,urlhaus,malware_download,Mozi,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://182.120.36.167:59313/i,urlhaus,malware_download,Mozi,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://182.123.210.123:37961/.i,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://182.127.46.59:57092/.i,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://182.127.46.59:57092/i,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://183.7.149.115:47168/i,urlhaus,malware_download,mirai,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://190.109.240.45:41134/.i,urlhaus,malware_download,"dakkatoni,Mozi",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://196.190.1.39:60963/Mozi.a,urlhaus,malware_download,"elf,mirai,ua-wget",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://203.177.28.149:51370/bin.sh,urlhaus,malware_download,Mozi,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://222.136.168.136:49730/bin.sh,urlhaus,malware_download,Mozi,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://222.136.168.136:49730/i,urlhaus,malware_download,Mozi,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://222.140.235.117:34213/bin.sh,urlhaus,malware_download,Mozi,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://222.140.235.117:34213/i,urlhaus,malware_download,Mozi,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://27.204.195.215:34298/bin.sh,urlhaus,malware_download,Mozi,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://27.215.139.50:40867/bin.sh,urlhaus,malware_download,Mozi,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://31.129.10.1:43867/bin.sh,urlhaus,malware_download,mirai,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://31.129.10.1:43867/i,urlhaus,malware_download,mirai,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://42.237.63.163:48039/bin.sh,urlhaus,malware_download,Mozi,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://42.237.63.163:48039/i,urlhaus,malware_download,Mozi,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://42.239.168.149:40246/i,urlhaus,malware_download,Mozi,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://59.96.138.84:35707/i,urlhaus,malware_download,Mozi,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://61.54.51.106:57541/bin.sh,urlhaus,malware_download,mirai,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://61.54.51.106:57541/i,urlhaus,malware_download,mirai,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://79.53.178.246:36303/i,urlhaus,malware_download,Mozi,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://81.16.113.253:21179/i,urlhaus,malware_download,"elf,hajime,mirai",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,http://95.137.206.97:60083/i,urlhaus,malware_download,Mozi,2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://github.com/Jinman077/Coinledger-desktopAI/releases/download/v2.3.4/Coinledger-desktopAI_installer_v1.0.0.bat,urlhaus,malware_download,"dropper,github",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://github.com/bjono6226/Faceit/releases/download/main/Faceit.exe,urlhaus,malware_download,"github,HijackLoader",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://github.com/tacaptermgars-wq/Vibin.Launcher/releases/download/v1.0/Client-built.exe,urlhaus,malware_download,"github,QuasarRAT",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/AbdelmoulaElAmrani/codeup-web-exercises/refs/heads/master/extra%20exercises/css/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/AzadNishad/RPS-GAme/refs/heads/main/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/CASDev10/oonique_admin/refs/heads/master/lib/modules/main/screens/banners/cubit/add_update_banner_cubit/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/DarshiVinushika/SampleRepo/refs/heads/main/NewSample/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/DilithRasanjana/Pataslk-/refs/heads/main/android/app/src/main/kotlin/com/example/pataslk/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/EmenChaher/autoloc/refs/heads/master/src/main/java/tn/esprit/tic/autoloc/web/controller/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/Hassannadeem861/Express-js-ways-of-output/refs/heads/main/static/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/HyderYash/skills-introduction-to-git/refs/heads/main/src/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/IRANZI/SpringBoot-BankApp/refs/heads/main/src/main/java/bank/restapi/spring/bankApp/config/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/IllumiChat/notebook-playground/refs/heads/main/examples/input/video/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/K-M-9/Movie-App/refs/heads/main/android/app/src/main/kotlin/com/example/flutter_project/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"ContagiousInterview,github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/LEVIII007/go-web-server-template/refs/heads/main/internal/config/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/NimnadaUGC/MrUni_Backend/refs/heads/main/src/main/java/edu/mrUni/crm/dto/request/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/SasinduYomal/Simple-Travel-Application/refs/heads/master/android/app/src/main/kotlin/com/example/traveling_app/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/Thuvarakan-Mahendran/java_project/refs/heads/main/out/production/javapronew/controller/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/abdallah244/moien-delevery-review/refs/heads/main/docs/assets/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/costa-tech/Life-on-Land--website/refs/heads/master/student1/Content%20Page/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/cynos28/docs/refs/heads/main/api-reference/endpoint/public/fonts/fa-solid-600.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/djeanabriones/exercise05/refs/heads/main/android/app/src/main/kotlin/com/example/my_app/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/jjeett0007/alx-low_level_programming/refs/heads/main/0x00-hello_world/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/jjeett0007/alx-pre_course/refs/heads/main/0x01-git/bash/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/jjeett0007/alx-system_engineering-devops/refs/heads/main/0x00-shell_basics/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/jjeett0007/xmrig-docker/refs/heads/main/log/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/kloudowl/docs/refs/heads/main/api-reference/endpoint/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/lokeke/CalorieCountdownAppforAndroidBrown/refs/heads/master/app/src/androidTest/java/ese/com/caloriecountdownappforandroidbrown/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/mayank30/FDUI/refs/heads/V-1.0/bootstrap/css/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/mayank30/Makan_Courier/refs/heads/master/Makan_Courier/assets/plugins/icheck/skins/flat/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/mayank30/PayUMoney/refs/heads/master/App_Code/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/mayank30/alfatestproject/refs/heads/master/Admin/components/uploadify/com/adobe/protocols/dict/events/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/mayank30/dino-game/refs/heads/master/assets/default_100_percent/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/mayank30/forestry-demo/refs/heads/master/uploads/2017/11/13/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/mayank30/gwt-google-apis/refs/heads/master/gears/samples/gwtnote/src/com/google/gwt/gears/sample/gwtnote/client/local/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/mayank30/kitesurfing/refs/heads/master/assets/bootstrap/css/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/mayank30/kuwait-delivery-app/refs/heads/master/com.courier_app/obj/Debug/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/mayank30/rifeconnect/refs/heads/master/admin/assets/sass/lbd/mixins/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/mayank30/testUI/refs/heads/master/ui/css/bootstrap/css/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/mayank30/testcmx/refs/heads/master/server/testData/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/mewanDimalsha/mcpServer/refs/heads/main/src/data/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/mewanDimalsha/mewanDimalsha/refs/heads/main/docs/assets/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/nio420/Portfolio/refs/heads/main/img/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/pankaj-creativitis/bcg/refs/heads/master/src/main/java/BCG5/bcg/business/my/dao/impl/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/sama-samer/sales-forecasting-and-optimization_depi-Project/refs/heads/main/store-sales-time-series-forecasting/sales-forecasting-and-optimization_depi-Project/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/samshawon10/Architects-Website/refs/heads/main/images/icons/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/samshawon10/C-Programming/refs/heads/main/Array_Problem/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/samshawon10/JavaScript/refs/heads/main/introduction%20to%20Javascript/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/samshawon10/Smart-Earthquake-Electronics-Project/refs/heads/main/assets/audio/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/samshawon10/SwiftCart/refs/heads/main/Assets/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85
+url,https://raw.githubusercontent.com/samshawon10/Web-Development-Project/refs/heads/main/Image/public/fonts/fa-solid-700.ttf,urlhaus,malware_download,"github,js,VSCode",2026-12-05 04:00:12,2026-12-05 06:18:46,85

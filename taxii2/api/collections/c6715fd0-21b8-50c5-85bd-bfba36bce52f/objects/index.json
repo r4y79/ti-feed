@@ -14,9 +14,39 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--5cb234ce-dbe1-5f36-98e4-2237e0c28d94",
+      "created": "2026-12-16T00:00:00Z",
+      "modified": "2026-12-22T22:00:00Z",
+      "created_by_ref": "identity--e0883e43-75f4-4c99-a142-ti-collector01",
+      "name": "CVE-2025-29927",
+      "description": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
+      "labels": [
+        "vulnerability"
+      ],
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2025-29927",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927"
+        }
+      ],
+      "extensions": {
+        "extension-definition--ti-collector": {
+          "extension_type": "property-extension",
+          "cisa_kev_date_added": "2026-12-16",
+          "cisa_kev_due_date": "2026-12-19",
+          "severity": "CRITICAL",
+          "vendor": "Vercel",
+          "product": "Next.js"
+        }
+      }
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--99a87874-4ad7-5ac9-be84-7d1967289bb6",
       "created": "2026-12-09T00:00:00Z",
-      "modified": "2026-12-21T22:00:00Z",
+      "modified": "2026-12-22T22:00:00Z",
       "created_by_ref": "identity--e0883e43-75f4-4c99-a142-ti-collector01",
       "name": "CVE-2026-142748",
       "description": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
@@ -44,9 +74,99 @@
     {
       "type": "vulnerability",
       "spec_version": "2.1",
+      "id": "vulnerability--b2a00810-0ddb-5083-9f56-250f03c081eb",
+      "created": "2026-04-16T00:00:00Z",
+      "modified": "2026-12-22T22:00:00Z",
+      "created_by_ref": "identity--e0883e43-75f4-4c99-a142-ti-collector01",
+      "name": "CVE-2026-34197",
+      "description": "Apache ActiveMQ contains an improper input validation vulnerability that allows for code injection.",
+      "labels": [
+        "vulnerability"
+      ],
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-34197",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34197"
+        }
+      ],
+      "extensions": {
+        "extension-definition--ti-collector": {
+          "extension_type": "property-extension",
+          "cisa_kev_date_added": "2026-04-16",
+          "cisa_kev_due_date": "2026-04-30",
+          "severity": "MEDIUM",
+          "vendor": "Apache",
+          "product": "ActiveMQ"
+        }
+      }
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--a569964e-f170-5655-87de-d403bc28cbb9",
+      "created": "2026-09-02T00:00:00Z",
+      "modified": "2026-12-22T22:00:00Z",
+      "created_by_ref": "identity--e0883e43-75f4-4c99-a142-ti-collector01",
+      "name": "CVE-2026-59822",
+      "description": "BerriAI LiteLLM contains an improper authentication vulnerability in the MCP Streamable HTTP endpoint that could allow an unauthenticated attacker to establish an authenticated MCP session using an arbitrary Bearer token.",
+      "labels": [
+        "vulnerability"
+      ],
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-59822",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-59822"
+        }
+      ],
+      "extensions": {
+        "extension-definition--ti-collector": {
+          "extension_type": "property-extension",
+          "cisa_kev_date_added": "2026-09-02",
+          "cisa_kev_due_date": "2026-09-16",
+          "severity": "CRITICAL",
+          "vendor": "BerriAI",
+          "product": "LiteLLM"
+        }
+      }
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--03382725-63be-5a77-a644-49591d5661a2",
+      "created": "2026-07-21T00:00:00Z",
+      "modified": "2026-12-22T22:00:00Z",
+      "created_by_ref": "identity--e0883e43-75f4-4c99-a142-ti-collector01",
+      "name": "CVE-2026-63030",
+      "description": "WordPress Core contains an interpretation conflict vulnerability that could allow an attacker to perform SQL Injection and achieve Remote Code Execution. This vulnerability can be chained with CVE-2026-60137.",
+      "labels": [
+        "vulnerability"
+      ],
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2026-63030",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63030"
+        }
+      ],
+      "extensions": {
+        "extension-definition--ti-collector": {
+          "extension_type": "property-extension",
+          "cisa_kev_date_added": "2026-07-21",
+          "cisa_kev_due_date": "2026-07-24",
+          "severity": "CRITICAL",
+          "vendor": "WordPress",
+          "product": "Core"
+        }
+      }
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
       "id": "vulnerability--0853a4b1-2621-54e7-b5ff-283a7da5a2c8",
       "created": "2026-12-16T00:00:00Z",
-      "modified": "2026-12-21T22:00:00Z",
+      "modified": "2026-12-22T22:00:00Z",
       "created_by_ref": "identity--e0883e43-75f4-4c99-a142-ti-collector01",
       "name": "CVE-2026-131524",
       "description": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
@@ -76,7 +196,7 @@
       "spec_version": "2.1",
       "id": "vulnerability--2db88efa-e3c7-529f-8848-4d4f9733e2d4",
       "created": "2026-12-16T00:00:00Z",
-      "modified": "2026-12-21T22:00:00Z",
+      "modified": "2026-12-22T22:00:00Z",
       "created_by_ref": "identity--e0883e43-75f4-4c99-a142-ti-collector01",
       "name": "CVE-2026-142383",
       "description": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
@@ -106,7 +226,7 @@
       "spec_version": "2.1",
       "id": "vulnerability--28ecd219-7535-5a90-afb6-ff5cf7840e86",
       "created": "2026-04-30T00:00:00Z",
-      "modified": "2026-12-21T22:00:00Z",
+      "modified": "2026-12-22T22:00:00Z",
       "created_by_ref": "identity--e0883e43-75f4-4c99-a142-ti-collector01",
       "name": "CVE-2026-41940",
       "description": "WebPros cPanel & WHM (WebHost Manager) and WP2 (WordPress Squared) contain an authentication bypass vulnerability in the login flow that allows unauthenticated remote attackers to gain unauthorized access to the control panel.",
@@ -136,7 +256,7 @@
       "spec_version": "2.1",
       "id": "vulnerability--d29bd546-a36e-5ab8-9240-bd79513c3d35",
       "created": "2026-10-26T00:00:00Z",
-      "modified": "2026-12-21T22:00:00Z",
+      "modified": "2026-12-22T22:00:00Z",
       "created_by_ref": "identity--e0883e43-75f4-4c99-a142-ti-collector01",
       "name": "CVE-2026-109618",
       "description": "PHP contains an out-of-memory corruption vulnerability that allows for unauthenticated remote code execution.",
@@ -166,7 +286,7 @@
       "spec_version": "2.1",
       "id": "vulnerability--68f53f70-20b5-5b0d-9a1b-94d52d719473",
       "created": "2026-10-26T00:00:00Z",
-      "modified": "2026-12-21T22:00:00Z",
+      "modified": "2026-12-22T22:00:00Z",
       "created_by_ref": "identity--e0883e43-75f4-4c99-a142-ti-collector01",
       "name": "CVE-2026-109619",
       "description": "PHP contains a stale internal request-state vulnerability that allows for unauthenticated remote code execution.",
@@ -196,7 +316,7 @@
       "spec_version": "2.1",
       "id": "vulnerability--618b6856-d079-5911-b4ce-32d7e5730d07",
       "created": "2026-09-25T00:00:00Z",
-      "modified": "2026-12-21T22:00:00Z",
+      "modified": "2026-12-22T22:00:00Z",
       "created_by_ref": "identity--e0883e43-75f4-4c99-a142-ti-collector01",
       "name": "CVE-2026-87902",
       "description": "WordPress Core contains a remote file inclusion vulnerability which could allow an unauthenticated attacker to make page-template resolution include a chosen readable local `.php` file outside the active theme directories, leading to remote code execution.",
@@ -226,7 +346,7 @@
       "spec_version": "2.1",
       "id": "vulnerability--8dbdf4c2-7b6f-537b-97e0-facadeec62af",
       "created": "2026-11-24T00:00:00Z",
-      "modified": "2026-12-21T22:00:00Z",
+      "modified": "2026-12-22T22:00:00Z",
       "created_by_ref": "identity--e0883e43-75f4-4c99-a142-ti-collector01",
       "name": "CVE-2026-132165",
       "description": "Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific conditions, the attacker can use install.php to attempt to reinstall Drupal on the site.",
@@ -256,7 +376,7 @@
       "spec_version": "2.1",
       "id": "vulnerability--e14d9340-39ca-55e7-a656-1c630a44615b",
       "created": "2026-11-18T00:00:00Z",
-      "modified": "2026-12-21T22:00:00Z",
+      "modified": "2026-12-22T22:00:00Z",
       "created_by_ref": "identity--e0883e43-75f4-4c99-a142-ti-collector01",
       "name": "CVE-2026-90436",
       "description": "Apache Axis contains an unsafe reflection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary code via a crafted SOAP fault message that causes Axis to load and instantiate an attacker-specified class when a suitable class is available on the application classpath. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version.",
@@ -286,7 +406,7 @@
       "spec_version": "2.1",
       "id": "vulnerability--01484122-e233-5b2d-b553-058f18e99752",
       "created": "2026-06-12T00:00:00Z",
-      "modified": "2026-12-21T22:00:00Z",
+      "modified": "2026-12-22T22:00:00Z",
       "created_by_ref": "identity--e0883e43-75f4-4c99-a142-ti-collector01",
       "name": "CVE-2026-35273",
       "description": "Oracle PeopleSoft Enterprise PeopleTools contains a missing authentication for critical function vulnerability which could allow an unauthenticated attacker to obtain takeover of PeopleSoft Enterprise PeopleTools.",
@@ -316,7 +436,7 @@
       "spec_version": "2.1",
       "id": "vulnerability--777c7842-3302-50c8-8ac5-29f87f92a635",
       "created": "2026-08-11T00:00:00Z",
-      "modified": "2026-12-21T22:00:00Z",
+      "modified": "2026-12-22T22:00:00Z",
       "created_by_ref": "identity--e0883e43-75f4-4c99-a142-ti-collector01",
       "name": "CVE-2026-72898",
       "description": "Metabase contains a SQL Injection vulnerability that allows an unauthenticated remote attacker to inject arbitrary SQL into the Metabase application database, which can give them administrator access to the instance. From there, the attacker could change the application configuration, steal stored credentials for the connected databases, read any data accessible through those connections, and export data.",
@@ -346,7 +466,7 @@
       "spec_version": "2.1",
       "id": "vulnerability--9d99ba77-cbc0-585b-9c31-257b3bb4d888",
       "created": "2026-05-01T00:00:00Z",
-      "modified": "2026-12-21T22:00:00Z",
+      "modified": "2026-12-22T22:00:00Z",
       "created_by_ref": "identity--e0883e43-75f4-4c99-a142-ti-collector01",
       "name": "CVE-2026-31431",
       "description": "Linux Kernel contains an incorrect resource transfer between spheres vulnerability that could allow for privilege escalation.",
@@ -376,7 +496,7 @@
       "spec_version": "2.1",
       "id": "vulnerability--73fb65d1-c75f-5a52-a2d1-2eadd6bf45d2",
       "created": "2026-07-22T00:00:00Z",
-      "modified": "2026-12-21T22:00:00Z",
+      "modified": "2026-12-22T22:00:00Z",
       "created_by_ref": "identity--e0883e43-75f4-4c99-a142-ti-collector01",
       "name": "CVE-2026-16232",
       "description": "Check Point SmartConsole contains an improper authentication vulnerability which could allow an unauthenticated remote attacker to obtain an application login token and use it to authenticate with full administrative privileges.",
@@ -406,7 +526,7 @@
       "spec_version": "2.1",
       "id": "vulnerability--9e2799ed-39ea-52e8-851e-0ac2737d3acd",
       "created": "2026-11-30T00:00:00Z",
-      "modified": "2026-12-21T22:00:00Z",
+      "modified": "2026-12-22T22:00:00Z",
       "created_by_ref": "identity--e0883e43-75f4-4c99-a142-ti-collector01",
       "name": "CVE-2026-61500",
       "description": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",

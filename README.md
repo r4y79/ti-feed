@@ -2,14 +2,14 @@
 
 Machine-readable indicators of compromise, refreshed automatically. Each publish lists the indicators **first seen in the last 24 hours** — every indicator appears in exactly one daily publish, and ones still active from earlier days are not repeated. To build a cumulative blocklist, keep the previous days' files (the `daily/` archive has them).
 
-**Last updated:** 2026-12-29 22:00 UTC — **1,498 indicators** · TLP:CLEAR
+**Last updated:** 2026-12-30 22:00 UTC — **1,551 indicators** · TLP:CLEAR
 
 | Type | Count |
 |---|---:|
-| Malicious Domains | 382 |
-| Malicious URLs | 366 |
-| Malware Hashes (SHA256) | 309 |
-| Malicious IPs | 241 |
+| Malicious IPs | 417 |
+| Malware Hashes (SHA256) | 330 |
+| Malicious URLs | 312 |
+| Malicious Domains | 292 |
 | Malware Hashes (MD5) | 200 |
 
 ## Consume it
@@ -45,8 +45,8 @@ collections  https://raw.githubusercontent.com/r4y79/ti-feed/main/taxii2/api/col
 
 | Collection | Objects | Endpoint |
 |---|---:|---|
-| IOCs — new in last 24 hours | 1,499 | [`objects`](https://raw.githubusercontent.com/r4y79/ti-feed/main/taxii2/api/collections/ffbda76d-19e2-5545-a2cc-bbb5d6ee0f14/objects/index.json) |
-| CISA KEV (30days) | 63 | [`objects`](https://raw.githubusercontent.com/r4y79/ti-feed/main/taxii2/api/collections/b0959dd1-db13-5431-ba4d-bbc866a2cf22/objects/index.json) |
+| IOCs — new in last 24 hours | 1,552 | [`objects`](https://raw.githubusercontent.com/r4y79/ti-feed/main/taxii2/api/collections/ffbda76d-19e2-5545-a2cc-bbb5d6ee0f14/objects/index.json) |
+| CISA KEV (30days) | 67 | [`objects`](https://raw.githubusercontent.com/r4y79/ti-feed/main/taxii2/api/collections/b0959dd1-db13-5431-ba4d-bbc866a2cf22/objects/index.json) |
 | CVE (30days) | 20 | [`objects`](https://raw.githubusercontent.com/r4y79/ti-feed/main/taxii2/api/collections/c6715fd0-21b8-50c5-85bd-bfba36bce52f/objects/index.json) |
 
 ```bash
@@ -58,7 +58,7 @@ curl -s https://raw.githubusercontent.com/r4y79/ti-feed/main/taxii2/api/collecti
 
 ## Archive
 
-`daily/YYYY/MM/` keeps every past run — a dated report and the matching CSV. Newest: [`daily/2026/12/report_20261229.md`](daily/2026/12/report_20261229.md).
+`daily/YYYY/MM/` keeps every past run — a dated report and the matching CSV. Newest: [`daily/2026/12/report_20261230.md`](daily/2026/12/report_20261230.md).
 
 ## Scope and limitations
 
